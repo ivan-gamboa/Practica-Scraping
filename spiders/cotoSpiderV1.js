@@ -14,7 +14,7 @@ async function scrapeCoto() {
     let productos = [];
 
     try {
-        browser = await firefox.launch({ headless: true })
+        browser = await firefox.launch({ headless: false })
         const context = await browser.newContext();
         const page = await context.newPage();
 
@@ -38,7 +38,7 @@ async function scrapeCoto() {
 
     }
     catch (error) {
-        console.error('CotoSpider falló en la extraccion', error.message);
+        console.error('CotoSpider falló en la extraccion: ', error.message);
     }
     finally {
         if (browser) {

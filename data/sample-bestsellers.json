@@ -1,0 +1,5317 @@
+{
+  "response": {
+    "results": [
+      {
+        "matched_terms": [],
+        "data": {
+          "id": "prod00534604",
+          "url": "_/R-00534604-00534604-200",
+          "price": [
+            {
+              "id": "pl219_00534604",
+              "store": "219",
+              "listPrice": 1549999,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl238_00534604",
+              "store": "238",
+              "listPrice": 1549999,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl092_00534604",
+              "store": "092",
+              "listPrice": 1549999,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl061_00534604",
+              "store": "061",
+              "listPrice": 1599999,
+              "priceList": "priceList061",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl182_00534604",
+              "store": "182",
+              "listPrice": 1549999,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl160_00534604",
+              "store": "160",
+              "listPrice": 1549999,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl189_00534604",
+              "store": "189",
+              "listPrice": 1549999,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl131_00534604",
+              "store": "131",
+              "listPrice": 1549999,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl178_00534604",
+              "store": "178",
+              "listPrice": 1549999,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl075_00534604",
+              "store": "075",
+              "listPrice": 1549999,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl165_00534604",
+              "store": "165",
+              "listPrice": 1549999,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl090_00534604",
+              "store": "090",
+              "listPrice": 1549999,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl085_00534604",
+              "store": "085",
+              "listPrice": 1549999,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl181_00534604",
+              "store": "181",
+              "listPrice": 1549999,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl188_00534604",
+              "store": "188",
+              "listPrice": 1549999,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl185_00534604",
+              "store": "185",
+              "listPrice": 1549999,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl215_00534604",
+              "store": "215",
+              "listPrice": 1549999,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl133_00534604",
+              "store": "133",
+              "listPrice": 1549999,
+              "priceList": "priceList133",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl204_00534604",
+              "store": "204",
+              "listPrice": 1549999,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl107_00534604",
+              "store": "107",
+              "listPrice": 1549999,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl129_00534604",
+              "store": "129",
+              "listPrice": 1549999,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl200_00534604",
+              "store": "200",
+              "listPrice": 1549999,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl109_00534604",
+              "store": "109",
+              "listPrice": 1549999,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl184_00534604",
+              "store": "184",
+              "listPrice": 1549999,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl220_00534604",
+              "store": "220",
+              "listPrice": 1549999,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl060_00534604",
+              "store": "060",
+              "listPrice": 1599999,
+              "priceList": "priceList060",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1322313.22
+            },
+            {
+              "id": "pl064_00534604",
+              "store": "064",
+              "listPrice": 1549999,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl063_00534604",
+              "store": "063",
+              "listPrice": 1549999,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl065_00534604",
+              "store": "065",
+              "listPrice": 1549999,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl078_00534604",
+              "store": "078",
+              "listPrice": 1549999,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl197_00534604",
+              "store": "197",
+              "listPrice": 1549999,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl091_00534604",
+              "store": "091",
+              "listPrice": 1549999,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl056_00534604",
+              "store": "056",
+              "listPrice": 1549999,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            },
+            {
+              "id": "pl209_00534604",
+              "store": "209",
+              "listPrice": 1549999,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1280990.91
+            }
+          ],
+          "sku_id": "sku00534604",
+          "sku_plu": 534604,
+          "discounts": [
+            {
+              "id": "40270920",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "1 Pago 20%",
+              "regularPrice": null,
+              "discountImage": "/content/images/cdigi/ofertas/comunidad.png",
+              "discountPrice": "$1239999.20",
+              "regularPriceText": "Precio Contado: $1549999"
+            }
+          ],
+          "sale_type": [
+            "Miembros Comunidad",
+            "Todas las Ofertas"
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00534600/00534604.jpg",
+          "product_brand": "BGH",
+          "product_is_noa": 1,
+          "sku_description": "Aire Acondicionado Split BGH Inverter 4500 Fg 5400 W Frio / Calor Bsi53wcgt",
+          "product_main_ean": 7796885455716,
+          "sku_display_name": "Aire Acondicionado Split BGH Inverter 4500 Fg 5400 W Frio / Calor Bsi53wcgt",
+          "product_weighable": 0,
+          "store_availability": [
+            "056",
+            "060",
+            "061",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "133",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_list_price": 1549999,
+          "product_quantity_step": 0,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00534600/00534604.jpg",
+          "product_format_quantity": 0,
+          "product_unit_of_measure": "UNI",
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00534600/00534604.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "86297770",
+              "comentarios": "",
+              "precioCuota": "$129166.58",
+              "cantidadCuotas": "12",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Aire Acondicionado Split BGH Inverter 4500 Fg 5400 W Frio / Calor Bsi53wcgt",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers"
+        }
+      },
+      {
+        "matched_terms": [],
+        "data": {
+          "id": "prod00637539",
+          "url": "_/R-00637539-00637539-200",
+          "price": [
+            {
+              "id": "pl181_00637539",
+              "store": "181",
+              "listPrice": 1299999,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl133_00637539",
+              "store": "133",
+              "listPrice": 1299999,
+              "priceList": "priceList133",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl220_00637539",
+              "store": "220",
+              "listPrice": 1299999,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl182_00637539",
+              "store": "182",
+              "listPrice": 1299999,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl090_00637539",
+              "store": "090",
+              "listPrice": 1299999,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl092_00637539",
+              "store": "092",
+              "listPrice": 1299999,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl185_00637539",
+              "store": "185",
+              "listPrice": 1299999,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl075_00637539",
+              "store": "075",
+              "listPrice": 1299999,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl085_00637539",
+              "store": "085",
+              "listPrice": 1299999,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl131_00637539",
+              "store": "131",
+              "listPrice": 1299999,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl091_00637539",
+              "store": "091",
+              "listPrice": 1299999,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl078_00637539",
+              "store": "078",
+              "listPrice": 1299999,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl129_00637539",
+              "store": "129",
+              "listPrice": 1299999,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl215_00637539",
+              "store": "215",
+              "listPrice": 1299999,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl109_00637539",
+              "store": "109",
+              "listPrice": 1299999,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl189_00637539",
+              "store": "189",
+              "listPrice": 1299999,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl197_00637539",
+              "store": "197",
+              "listPrice": 1299999,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl064_00637539",
+              "store": "064",
+              "listPrice": 1299999,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl165_00637539",
+              "store": "165",
+              "listPrice": 1299999,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl219_00637539",
+              "store": "219",
+              "listPrice": 1299999,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl065_00637539",
+              "store": "065",
+              "listPrice": 1299999,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl238_00637539",
+              "store": "238",
+              "listPrice": 1299999,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl188_00637539",
+              "store": "188",
+              "listPrice": 1299999,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl107_00637539",
+              "store": "107",
+              "listPrice": 1299999,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl209_00637539",
+              "store": "209",
+              "listPrice": 1299999,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl204_00637539",
+              "store": "204",
+              "listPrice": 1299999,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl184_00637539",
+              "store": "184",
+              "listPrice": 1299999,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl056_00637539",
+              "store": "056",
+              "listPrice": 1299999,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl063_00637539",
+              "store": "063",
+              "listPrice": 1299999,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl160_00637539",
+              "store": "160",
+              "listPrice": 1299999,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl178_00637539",
+              "store": "178",
+              "listPrice": 1299999,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            },
+            {
+              "id": "pl200_00637539",
+              "store": "200",
+              "listPrice": 1299999,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1074379.34
+            }
+          ],
+          "sku_id": "sku00637539",
+          "sku_plu": 637539,
+          "sale_type": [
+            "Miembros Comunidad",
+            "Todas las Ofertas"
+          ],
+          "discounts": [
+            {
+              "id": "40285664",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "1 Pago 20%",
+              "regularPrice": null,
+              "discountImage": "/content/images/cdigi/ofertas/comunidad.png",
+              "discountPrice": "$1039999.20",
+              "regularPriceText": "Precio Contado: $1299999"
+            }
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00637500/00637539.jpg",
+          "product_brand": "RCA",
+          "product_is_noa": 1,
+          "sku_description": "Aire Acondicionado Split RCA Inverter 5000 Fg 5200 W Frio / Calor Aahp5800inv-f",
+          "product_main_ean": 7796941231131,
+          "sku_display_name": "Aire Acondicionado Split RCA Inverter 5000 Fg 5200 W Frio / Calor Aahp5800inv-f",
+          "product_weighable": 0,
+          "store_availability": [
+            "056",
+            "060",
+            "061",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "133",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_list_price": 1299999,
+          "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00637500/00637539.jpg",
+          "product_format_quantity": 0,
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00637500/00637539.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "86318010",
+              "comentarios": "",
+              "precioCuota": "$108333.25",
+              "cantidadCuotas": "12",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Aire Acondicionado Split RCA Inverter 5000 Fg 5200 W Frio / Calor Aahp5800inv-f",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers"
+        }
+      },
+      {
+        "matched_terms": [],
+        "data": {
+          "id": "prod00534603",
+          "url": "_/R-00534603-00534603-200",
+          "price": [
+            {
+              "id": "pl092_00534603",
+              "store": "092",
+              "listPrice": 1099999,
+              "priceList": "priceList092",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl238_00534603",
+              "store": "238",
+              "listPrice": 1099999,
+              "priceList": "priceList238",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl061_00534603",
+              "store": "061",
+              "listPrice": 859788,
+              "priceList": "priceList061",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl182_00534603",
+              "store": "182",
+              "listPrice": 1099999,
+              "priceList": "priceList182",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl090_00534603",
+              "store": "090",
+              "listPrice": 1099999,
+              "priceList": "priceList090",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl085_00534603",
+              "store": "085",
+              "listPrice": 1099999,
+              "priceList": "priceList085",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl181_00534603",
+              "store": "181",
+              "listPrice": 1099999,
+              "priceList": "priceList181",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl204_00534603",
+              "store": "204",
+              "listPrice": 1099999,
+              "priceList": "priceList204",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl200_00534603",
+              "store": "200",
+              "listPrice": 1099999,
+              "priceList": "priceList200",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl109_00534603",
+              "store": "109",
+              "listPrice": 1099999,
+              "priceList": "priceList109",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl131_00534603",
+              "store": "131",
+              "listPrice": 1099999,
+              "priceList": "priceList131",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl165_00534603",
+              "store": "165",
+              "listPrice": 1099999,
+              "priceList": "priceList165",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl188_00534603",
+              "store": "188",
+              "listPrice": 1099999,
+              "priceList": "priceList188",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl107_00534603",
+              "store": "107",
+              "listPrice": 1099999,
+              "priceList": "priceList107",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl091_00534603",
+              "store": "091",
+              "listPrice": 1099999,
+              "priceList": "priceList091",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl219_00534603",
+              "store": "219",
+              "listPrice": 1099999,
+              "priceList": "priceList219",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl075_00534603",
+              "store": "075",
+              "listPrice": 1099999,
+              "priceList": "priceList075",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl215_00534603",
+              "store": "215",
+              "listPrice": 1099999,
+              "priceList": "priceList215",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl133_00534603",
+              "store": "133",
+              "listPrice": 1099999,
+              "priceList": "priceList133",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl129_00534603",
+              "store": "129",
+              "listPrice": 1099999,
+              "priceList": "priceList129",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl189_00534603",
+              "store": "189",
+              "listPrice": 1099999,
+              "priceList": "priceList189",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl184_00534603",
+              "store": "184",
+              "listPrice": 1099999,
+              "priceList": "priceList184",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl209_00534603",
+              "store": "209",
+              "listPrice": 1099999,
+              "priceList": "priceList209",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl185_00534603",
+              "store": "185",
+              "listPrice": 1099999,
+              "priceList": "priceList185",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl160_00534603",
+              "store": "160",
+              "listPrice": 1099999,
+              "priceList": "priceList160",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl078_00534603",
+              "store": "078",
+              "listPrice": 1099999,
+              "priceList": "priceList078",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl197_00534603",
+              "store": "197",
+              "listPrice": 1099999,
+              "priceList": "priceList197",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl056_00534603",
+              "store": "056",
+              "listPrice": 1099999,
+              "priceList": "priceList056",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl065_00534603",
+              "store": "065",
+              "listPrice": 1099999,
+              "priceList": "priceList065",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl220_00534603",
+              "store": "220",
+              "listPrice": 1099999,
+              "priceList": "priceList220",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl064_00534603",
+              "store": "064",
+              "listPrice": 1099999,
+              "priceList": "priceList064",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl178_00534603",
+              "store": "178",
+              "listPrice": 1099999,
+              "priceList": "priceList178",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            },
+            {
+              "id": "pl060_00534603",
+              "store": "060",
+              "listPrice": 1199988,
+              "priceList": "priceList060",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991725.62
+            },
+            {
+              "id": "pl063_00534603",
+              "store": "063",
+              "listPrice": 1099999,
+              "priceList": "priceList063",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 909090.08
+            }
+          ],
+          "sku_id": "sku00534603",
+          "sku_plu": 534603,
+          "discounts": [
+            {
+              "id": "40271033",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "1 Pago 25%",
+              "regularPrice": null,
+              "discountImage": "/content/images/cdigi/ofertas/comunidad.png",
+              "discountPrice": "$824999.25",
+              "regularPriceText": "Precio Contado: $1099999"
+            }
+          ],
+          "sale_type": [
+            "Exclusivas",
+            "Todas las Ofertas"
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00534600/00534603.jpg",
+          "product_brand": "BGH",
+          "product_is_noa": 1,
+          "sku_description": "Aire Acondicionado Split BGH Inverter 3000 Fg 3550 W Frio / Calor Bsi35wcjw",
+          "product_main_ean": 7796885455693,
+          "sku_display_name": "Aire Acondicionado Split BGH Inverter 3000 Fg 3550 W Frio / Calor Bsi35wcjw",
+          "product_weighable": 0,
+          "product_list_price": 1099999,
+          "store_availability": [
+            "056",
+            "060",
+            "061",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "133",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_quantity_step": 0,
+          "product_format_quantity": 0,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00534600/00534603.jpg",
+          "product_unit_of_measure": "UNI",
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00534600/00534603.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "86297894",
+              "comentarios": "",
+              "precioCuota": "$91666.58",
+              "cantidadCuotas": "12",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Aire Acondicionado Split BGH Inverter 3000 Fg 3550 W Frio / Calor Bsi35wcjw",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers"
+        }
+      },
+      {
+        "matched_terms": [],
+        "data": {
+          "id": "prod00634191",
+          "url": "_/R-00634191-00634191-200",
+          "price": [
+            {
+              "id": "pl181_00634191",
+              "store": "181",
+              "listPrice": 1319999,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl220_00634191",
+              "store": "220",
+              "listPrice": 1319999,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl197_00634191",
+              "store": "197",
+              "listPrice": 1319999,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl063_00634191",
+              "store": "063",
+              "listPrice": 1319999,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl091_00634191",
+              "store": "091",
+              "listPrice": 1319999,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl209_00634191",
+              "store": "209",
+              "listPrice": 1319999,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl204_00634191",
+              "store": "204",
+              "listPrice": 1319999,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl092_00634191",
+              "store": "092",
+              "listPrice": 1319999,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl075_00634191",
+              "store": "075",
+              "listPrice": 1319999,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl065_00634191",
+              "store": "065",
+              "listPrice": 1319999,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl129_00634191",
+              "store": "129",
+              "listPrice": 1319999,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl200_00634191",
+              "store": "200",
+              "listPrice": 1319999,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl133_00634191",
+              "store": "133",
+              "listPrice": 1319999,
+              "priceList": "priceList133",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl056_00634191",
+              "store": "056",
+              "listPrice": 1319999,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl219_00634191",
+              "store": "219",
+              "listPrice": 1319999,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl188_00634191",
+              "store": "188",
+              "listPrice": 1319999,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl131_00634191",
+              "store": "131",
+              "listPrice": 1319999,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl109_00634191",
+              "store": "109",
+              "listPrice": 1319999,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl182_00634191",
+              "store": "182",
+              "listPrice": 1319999,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl238_00634191",
+              "store": "238",
+              "listPrice": 1319999,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl165_00634191",
+              "store": "165",
+              "listPrice": 1319999,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl185_00634191",
+              "store": "185",
+              "listPrice": 1319999,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl078_00634191",
+              "store": "078",
+              "listPrice": 1319999,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl107_00634191",
+              "store": "107",
+              "listPrice": 1319999,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl189_00634191",
+              "store": "189",
+              "listPrice": 1319999,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl160_00634191",
+              "store": "160",
+              "listPrice": 1319999,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl215_00634191",
+              "store": "215",
+              "listPrice": 1319999,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl090_00634191",
+              "store": "090",
+              "listPrice": 1319999,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl064_00634191",
+              "store": "064",
+              "listPrice": 1319999,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl184_00634191",
+              "store": "184",
+              "listPrice": 1319999,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl085_00634191",
+              "store": "085",
+              "listPrice": 1319999,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            },
+            {
+              "id": "pl178_00634191",
+              "store": "178",
+              "listPrice": 1319999,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1090908.26
+            }
+          ],
+          "sku_id": "sku00634191",
+          "sku_plu": 634191,
+          "discounts": [
+            {
+              "id": "40271151",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "1 Pago 20%",
+              "regularPrice": null,
+              "discountImage": "/content/images/cdigi/ofertas/comunidad.png",
+              "discountPrice": "$1055999.20",
+              "regularPriceText": "Precio Contado: $1319999"
+            }
+          ],
+          "sale_type": [
+            "Miembros Comunidad",
+            "Todas las Ofertas"
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00634100/00634191.jpg",
+          "product_brand": "PHILCO",
+          "product_is_noa": 1,
+          "sku_description": "Aire Acondicionado Split PHILCO Inverter 4700 Fg 5500 W Frio / Calor Phin55ha2an",
+          "product_main_ean": 7796962010197,
+          "sku_display_name": "Aire Acondicionado Split PHILCO Inverter 4700 Fg 5500 W Frio / Calor Phin55ha2an",
+          "product_weighable": 0,
+          "product_list_price": 1319999,
+          "store_availability": [
+            "056",
+            "060",
+            "061",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "133",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_quantity_step": 0,
+          "product_format_quantity": 0,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00634100/00634191.jpg",
+          "product_unit_of_measure": "UNI",
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00634100/00634191.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "86298023",
+              "comentarios": "",
+              "precioCuota": "$109999.92",
+              "cantidadCuotas": "12",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Aire Acondicionado Split PHILCO Inverter 4700 Fg 5500 W Frio / Calor Phin55ha2an",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers"
+        }
+      },
+      {
+        "matched_terms": [],
+        "data": {
+          "id": "prod00635347",
+          "url": "_/R-00635347-00635347-200",
+          "price": [
+            {
+              "id": "pl238_00635347",
+              "store": "238",
+              "listPrice": 1079982,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl197_00635347",
+              "store": "197",
+              "listPrice": 1079982,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl178_00635347",
+              "store": "178",
+              "listPrice": 1079982,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl189_00635347",
+              "store": "189",
+              "listPrice": 1079982,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl184_00635347",
+              "store": "184",
+              "listPrice": 1079982,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl219_00635347",
+              "store": "219",
+              "listPrice": 1079982,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl133_00635347",
+              "store": "133",
+              "listPrice": 1079982,
+              "priceList": "priceList133",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl090_00635347",
+              "store": "090",
+              "listPrice": 1079982,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl209_00635347",
+              "store": "209",
+              "listPrice": 1079982,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl182_00635347",
+              "store": "182",
+              "listPrice": 1079982,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl204_00635347",
+              "store": "204",
+              "listPrice": 1079982,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl215_00635347",
+              "store": "215",
+              "listPrice": 1079982,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl056_00635347",
+              "store": "056",
+              "listPrice": 1079982,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl160_00635347",
+              "store": "160",
+              "listPrice": 1079982,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl220_00635347",
+              "store": "220",
+              "listPrice": 1079982,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl107_00635347",
+              "store": "107",
+              "listPrice": 1079982,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl063_00635347",
+              "store": "063",
+              "listPrice": 1079982,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl109_00635347",
+              "store": "109",
+              "listPrice": 1079982,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl092_00635347",
+              "store": "092",
+              "listPrice": 1079982,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl085_00635347",
+              "store": "085",
+              "listPrice": 1079982,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl078_00635347",
+              "store": "078",
+              "listPrice": 1079982,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl129_00635347",
+              "store": "129",
+              "listPrice": 1079982,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl131_00635347",
+              "store": "131",
+              "listPrice": 1079982,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl091_00635347",
+              "store": "091",
+              "listPrice": 1079982,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl064_00635347",
+              "store": "064",
+              "listPrice": 1079982,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl165_00635347",
+              "store": "165",
+              "listPrice": 1079982,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl075_00635347",
+              "store": "075",
+              "listPrice": 1079982,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl188_00635347",
+              "store": "188",
+              "listPrice": 1079982,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl065_00635347",
+              "store": "065",
+              "listPrice": 1079982,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl185_00635347",
+              "store": "185",
+              "listPrice": 1079982,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl181_00635347",
+              "store": "181",
+              "listPrice": 1079982,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            },
+            {
+              "id": "pl200_00635347",
+              "store": "200",
+              "listPrice": 1079982,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 892547.11
+            }
+          ],
+          "sku_id": "sku00635347",
+          "sku_plu": 635347,
+          "discounts": [
+            {
+              "id": "40261478",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "1 Pago 25%",
+              "regularPrice": null,
+              "discountImage": "/content/images/cdigi/ofertas/comunidad.png",
+              "discountPrice": "$799942.67",
+              "regularPriceText": "Precio Contado: $1079982"
+            }
+          ],
+          "sale_type": [
+            "Miembros Comunidad",
+            "Todas las Ofertas"
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00635300/00635347.jpg",
+          "product_brand": "TCL",
+          "product_is_noa": 1,
+          "sku_description": "Aire Acondicionado Split TCL Inverter 3180 Fg 3700 W Frio / Calor Taca-3700fcsd/tpro",
+          "product_main_ean": 7796941324277,
+          "sku_display_name": "Aire Acondicionado Split TCL Inverter 3180 Fg 3700 W Frio / Calor Taca-3700fcsd/tpro",
+          "product_weighable": 0,
+          "product_list_price": 1079982,
+          "store_availability": [
+            "056",
+            "060",
+            "061",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "133",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_quantity_step": 0,
+          "product_format_quantity": 0,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00635300/00635347.jpg",
+          "product_unit_of_measure": "UNI",
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00635300/00635347.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "86288347",
+              "comentarios": "",
+              "precioCuota": "$89998.5",
+              "cantidadCuotas": "12",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Aire Acondicionado Split TCL Inverter 3180 Fg 3700 W Frio / Calor Taca-3700fcsd/tpro",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers"
+        }
+      },
+      {
+        "matched_terms": [],
+        "data": {
+          "id": "prod00637544",
+          "url": "_/R-00637544-00637544-200",
+          "price": [
+            {
+              "id": "pl181_00637544",
+              "store": "181",
+              "listPrice": 989999,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl107_00637544",
+              "store": "107",
+              "listPrice": 989999,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl133_00637544",
+              "store": "133",
+              "listPrice": 989999,
+              "priceList": "priceList133",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl220_00637544",
+              "store": "220",
+              "listPrice": 989999,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl182_00637544",
+              "store": "182",
+              "listPrice": 989999,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl090_00637544",
+              "store": "090",
+              "listPrice": 989999,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl092_00637544",
+              "store": "092",
+              "listPrice": 989999,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl185_00637544",
+              "store": "185",
+              "listPrice": 989999,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl075_00637544",
+              "store": "075",
+              "listPrice": 989999,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl085_00637544",
+              "store": "085",
+              "listPrice": 989999,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl131_00637544",
+              "store": "131",
+              "listPrice": 989999,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl091_00637544",
+              "store": "091",
+              "listPrice": 989999,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl078_00637544",
+              "store": "078",
+              "listPrice": 989999,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl129_00637544",
+              "store": "129",
+              "listPrice": 989999,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl215_00637544",
+              "store": "215",
+              "listPrice": 989999,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl109_00637544",
+              "store": "109",
+              "listPrice": 989999,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl197_00637544",
+              "store": "197",
+              "listPrice": 989999,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl238_00637544",
+              "store": "238",
+              "listPrice": 989999,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl189_00637544",
+              "store": "189",
+              "listPrice": 989999,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl064_00637544",
+              "store": "064",
+              "listPrice": 989999,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl219_00637544",
+              "store": "219",
+              "listPrice": 989999,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl065_00637544",
+              "store": "065",
+              "listPrice": 989999,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl063_00637544",
+              "store": "063",
+              "listPrice": 989999,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl165_00637544",
+              "store": "165",
+              "listPrice": 989999,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl209_00637544",
+              "store": "209",
+              "listPrice": 989999,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl204_00637544",
+              "store": "204",
+              "listPrice": 989999,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl184_00637544",
+              "store": "184",
+              "listPrice": 989999,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl056_00637544",
+              "store": "056",
+              "listPrice": 989999,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl160_00637544",
+              "store": "160",
+              "listPrice": 989999,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl178_00637544",
+              "store": "178",
+              "listPrice": 989999,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl188_00637544",
+              "store": "188",
+              "listPrice": 989999,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            },
+            {
+              "id": "pl200_00637544",
+              "store": "200",
+              "listPrice": 989999,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 818180.99
+            }
+          ],
+          "sku_id": "sku00637544",
+          "sku_plu": 637544,
+          "discounts": [
+            {
+              "id": "40271360",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "1 Pago 20%",
+              "regularPrice": null,
+              "discountImage": "/content/images/cdigi/ofertas/comunidad.png",
+              "discountPrice": "$791999.20",
+              "regularPriceText": "Precio Contado: $989999"
+            }
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00637500/00637544.jpg",
+          "sale_type": [
+            "Miembros Comunidad",
+            "Todas las Ofertas"
+          ],
+          "product_brand": "RCA",
+          "product_is_noa": 1,
+          "sku_description": "Aire Acondicionado Split RCA Inverter 2838 Fg 3300 W Frio / Calor Aahp3300inv",
+          "sku_display_name": "Aire Acondicionado Split RCA Inverter 2838 Fg 3300 W Frio / Calor Aahp3300inv",
+          "product_main_ean": 7796941231124,
+          "product_weighable": 0,
+          "store_availability": [
+            "056",
+            "060",
+            "061",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "133",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_list_price": 989999,
+          "product_quantity_step": 0,
+          "product_format_quantity": 0,
+          "product_unit_of_measure": "UNI",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00637500/00637544.jpg",
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00637500/00637544.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "86298255",
+              "comentarios": "",
+              "precioCuota": "$82499.92",
+              "cantidadCuotas": "12",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Aire Acondicionado Split RCA Inverter 2838 Fg 3300 W Frio / Calor Aahp3300inv",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers"
+        }
+      },
+      {
+        "matched_terms": [],
+        "data": {
+          "id": "prod00634190",
+          "url": "_/R-00634190-00634190-200",
+          "price": [
+            {
+              "id": "pl185_00634190",
+              "store": "185",
+              "listPrice": 1199999,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl133_00634190",
+              "store": "133",
+              "listPrice": 1199999,
+              "priceList": "priceList133",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl189_00634190",
+              "store": "189",
+              "listPrice": 1199999,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl064_00634190",
+              "store": "064",
+              "listPrice": 1199999,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl204_00634190",
+              "store": "204",
+              "listPrice": 1199999,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl178_00634190",
+              "store": "178",
+              "listPrice": 1199999,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl160_00634190",
+              "store": "160",
+              "listPrice": 1199999,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl238_00634190",
+              "store": "238",
+              "listPrice": 1199999,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl209_00634190",
+              "store": "209",
+              "listPrice": 1199999,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl182_00634190",
+              "store": "182",
+              "listPrice": 1199999,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl219_00634190",
+              "store": "219",
+              "listPrice": 1199999,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl090_00634190",
+              "store": "090",
+              "listPrice": 1199999,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl085_00634190",
+              "store": "085",
+              "listPrice": 1199999,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl220_00634190",
+              "store": "220",
+              "listPrice": 1199999,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl107_00634190",
+              "store": "107",
+              "listPrice": 1199999,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl165_00634190",
+              "store": "165",
+              "listPrice": 1199999,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl078_00634190",
+              "store": "078",
+              "listPrice": 1199999,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl075_00634190",
+              "store": "075",
+              "listPrice": 1199999,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl200_00634190",
+              "store": "200",
+              "listPrice": 1199999,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl065_00634190",
+              "store": "065",
+              "listPrice": 1199999,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl215_00634190",
+              "store": "215",
+              "listPrice": 1199999,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl129_00634190",
+              "store": "129",
+              "listPrice": 1199999,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl188_00634190",
+              "store": "188",
+              "listPrice": 1199999,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl184_00634190",
+              "store": "184",
+              "listPrice": 1199999,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl092_00634190",
+              "store": "092",
+              "listPrice": 1199999,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl063_00634190",
+              "store": "063",
+              "listPrice": 1199999,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl197_00634190",
+              "store": "197",
+              "listPrice": 1199999,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl131_00634190",
+              "store": "131",
+              "listPrice": 1199999,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl109_00634190",
+              "store": "109",
+              "listPrice": 1199999,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl056_00634190",
+              "store": "056",
+              "listPrice": 1199999,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl091_00634190",
+              "store": "091",
+              "listPrice": 1199999,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            },
+            {
+              "id": "pl181_00634190",
+              "store": "181",
+              "listPrice": 1199999,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 991734.71
+            }
+          ],
+          "sku_id": "sku00634190",
+          "sku_plu": 634190,
+          "sale_type": [
+            "Miembros Comunidad",
+            "Todas las Ofertas"
+          ],
+          "discounts": [
+            {
+              "id": "40271079",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "1 Pago 20%",
+              "regularPrice": null,
+              "discountImage": "/content/images/cdigi/ofertas/comunidad.png",
+              "discountPrice": "$959999.20",
+              "regularPriceText": "Precio Contado: $1199999"
+            }
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00634100/00634190.jpg",
+          "product_brand": "PHILCO",
+          "product_is_noa": 1,
+          "sku_description": "Aire Acondicionado Split PHILCO Inverter 3200 Fg 3750 W Frio / Calor Phin37ha2an",
+          "product_main_ean": 7796962008255,
+          "sku_display_name": "Aire Acondicionado Split PHILCO Inverter 3200 Fg 3750 W Frio / Calor Phin37ha2an",
+          "product_weighable": 0,
+          "store_availability": [
+            "056",
+            "060",
+            "061",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "133",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_list_price": 1199999,
+          "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00634100/00634190.jpg",
+          "product_format_quantity": 0,
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00634100/00634190.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "86297942",
+              "comentarios": "",
+              "precioCuota": "$99999.92",
+              "cantidadCuotas": "12",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Aire Acondicionado Split PHILCO Inverter 3200 Fg 3750 W Frio / Calor Phin37ha2an",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers"
+        }
+      },
+      {
+        "matched_terms": [],
+        "data": {
+          "id": "prod00600893",
+          "url": "_/R-00600893-00600893-200",
+          "price": [
+            {
+              "id": "pl197_00600893",
+              "store": "197",
+              "listPrice": 809999,
+              "priceList": "priceList197",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl109_00600893",
+              "store": "109",
+              "listPrice": 809999,
+              "priceList": "priceList109",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl129_00600893",
+              "store": "129",
+              "listPrice": 809999,
+              "priceList": "priceList129",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl200_00600893",
+              "store": "200",
+              "listPrice": 809999,
+              "priceList": "priceList200",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl188_00600893",
+              "store": "188",
+              "listPrice": 809999,
+              "priceList": "priceList188",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl160_00600893",
+              "store": "160",
+              "listPrice": 809999,
+              "priceList": "priceList160",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl189_00600893",
+              "store": "189",
+              "listPrice": 809999,
+              "priceList": "priceList189",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl075_00600893",
+              "store": "075",
+              "listPrice": 809999,
+              "priceList": "priceList075",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl131_00600893",
+              "store": "131",
+              "listPrice": 809999,
+              "priceList": "priceList131",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl065_00600893",
+              "store": "065",
+              "listPrice": 809999,
+              "priceList": "priceList065",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl091_00600893",
+              "store": "091",
+              "listPrice": 809999,
+              "priceList": "priceList091",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl165_00600893",
+              "store": "165",
+              "listPrice": 809999,
+              "priceList": "priceList165",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl185_00600893",
+              "store": "185",
+              "listPrice": 809999,
+              "priceList": "priceList185",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl220_00600893",
+              "store": "220",
+              "listPrice": 809999,
+              "priceList": "priceList220",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl064_00600893",
+              "store": "064",
+              "listPrice": 809999,
+              "priceList": "priceList064",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl238_00600893",
+              "store": "238",
+              "listPrice": 809999,
+              "priceList": "priceList238",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl182_00600893",
+              "store": "182",
+              "listPrice": 809999,
+              "priceList": "priceList182",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl085_00600893",
+              "store": "085",
+              "listPrice": 809999,
+              "priceList": "priceList085",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl107_00600893",
+              "store": "107",
+              "listPrice": 809999,
+              "priceList": "priceList107",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl078_00600893",
+              "store": "078",
+              "listPrice": 809999,
+              "priceList": "priceList078",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl215_00600893",
+              "store": "215",
+              "listPrice": 809999,
+              "priceList": "priceList215",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl181_00600893",
+              "store": "181",
+              "listPrice": 809999,
+              "priceList": "priceList181",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl063_00600893",
+              "store": "063",
+              "listPrice": 809999,
+              "priceList": "priceList063",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl056_00600893",
+              "store": "056",
+              "listPrice": 809999,
+              "priceList": "priceList056",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl133_00600893",
+              "store": "133",
+              "listPrice": 809999,
+              "priceList": "priceList133",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl209_00600893",
+              "store": "209",
+              "listPrice": 809999,
+              "priceList": "priceList209",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl092_00600893",
+              "store": "092",
+              "listPrice": 809999,
+              "priceList": "priceList092",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl204_00600893",
+              "store": "204",
+              "listPrice": 809999,
+              "priceList": "priceList204",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl060_00600893",
+              "store": "060",
+              "listPrice": 699999,
+              "priceList": "priceList060",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 578511.57
+            },
+            {
+              "id": "pl090_00600893",
+              "store": "090",
+              "listPrice": 809999,
+              "priceList": "priceList090",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl178_00600893",
+              "store": "178",
+              "listPrice": 809999,
+              "priceList": "priceList178",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl184_00600893",
+              "store": "184",
+              "listPrice": 809999,
+              "priceList": "priceList184",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl061_00600893",
+              "store": "061",
+              "listPrice": 699999,
+              "priceList": "priceList061",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            },
+            {
+              "id": "pl219_00600893",
+              "store": "219",
+              "listPrice": 809999,
+              "priceList": "priceList219",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 669420.66
+            }
+          ],
+          "sku_id": "sku00600893",
+          "sku_plu": 600893,
+          "discounts": [
+            {
+              "id": "40268894",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "20%Dto",
+              "regularPrice": "$809999",
+              "discountImage": null,
+              "discountPrice": "$647999.20",
+              "regularPriceText": "Precio Regular:"
+            }
+          ],
+          "sale_type": [
+            "Exclusivas",
+            "Todas las Ofertas"
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00600800/00600893.jpg",
+          "product_brand": "TOP HOUSE",
+          "product_is_noa": 1,
+          "sku_description": "Aire Acondicionado Split TOP HOUSE 2200 Fg 2600 W Frio / Calor Ths26wcew",
+          "product_main_ean": 7796885016634,
+          "sku_display_name": "Aire Acondicionado Split TOP HOUSE 2200 Fg 2600 W Frio / Calor Ths26wcew",
+          "product_weighable": 0,
+          "store_availability": [
+            "056",
+            "060",
+            "061",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "133",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_list_price": 809999,
+          "product_quantity_step": 0,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00600800/00600893.jpg",
+          "product_format_quantity": 0,
+          "product_unit_of_measure": "UNI",
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00600800/00600893.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "86295734",
+              "comentarios": "",
+              "precioCuota": "$53999.93",
+              "cantidadCuotas": "12",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Aire Acondicionado Split TOP HOUSE 2200 Fg 2600 W Frio / Calor Ths26wcew",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers"
+        }
+      },
+      {
+        "matched_terms": [],
+        "data": {
+          "id": "prod00634192",
+          "url": "_/R-00634192-00634192-200",
+          "price": [
+            {
+              "id": "pl091_00634192",
+              "store": "091",
+              "listPrice": 1999999,
+              "priceList": "priceList091",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl065_00634192",
+              "store": "065",
+              "listPrice": 1999999,
+              "priceList": "priceList065",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl056_00634192",
+              "store": "056",
+              "listPrice": 1999999,
+              "priceList": "priceList056",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl184_00634192",
+              "store": "184",
+              "listPrice": 1999999,
+              "priceList": "priceList184",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl063_00634192",
+              "store": "063",
+              "listPrice": 1999999,
+              "priceList": "priceList063",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl238_00634192",
+              "store": "238",
+              "listPrice": 1999999,
+              "priceList": "priceList238",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl197_00634192",
+              "store": "197",
+              "listPrice": 1999999,
+              "priceList": "priceList197",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl092_00634192",
+              "store": "092",
+              "listPrice": 1999999,
+              "priceList": "priceList092",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl209_00634192",
+              "store": "209",
+              "listPrice": 1999999,
+              "priceList": "priceList209",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl131_00634192",
+              "store": "131",
+              "listPrice": 1999999,
+              "priceList": "priceList131",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl109_00634192",
+              "store": "109",
+              "listPrice": 1999999,
+              "priceList": "priceList109",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl182_00634192",
+              "store": "182",
+              "listPrice": 1999999,
+              "priceList": "priceList182",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl064_00634192",
+              "store": "064",
+              "listPrice": 1999999,
+              "priceList": "priceList064",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl204_00634192",
+              "store": "204",
+              "listPrice": 1999999,
+              "priceList": "priceList204",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl178_00634192",
+              "store": "178",
+              "listPrice": 1999999,
+              "priceList": "priceList178",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl090_00634192",
+              "store": "090",
+              "listPrice": 1999999,
+              "priceList": "priceList090",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl075_00634192",
+              "store": "075",
+              "listPrice": 1999999,
+              "priceList": "priceList075",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl165_00634192",
+              "store": "165",
+              "listPrice": 1999999,
+              "priceList": "priceList165",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl107_00634192",
+              "store": "107",
+              "listPrice": 1999999,
+              "priceList": "priceList107",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl200_00634192",
+              "store": "200",
+              "listPrice": 1999999,
+              "priceList": "priceList200",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl160_00634192",
+              "store": "160",
+              "listPrice": 1999999,
+              "priceList": "priceList160",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl133_00634192",
+              "store": "133",
+              "listPrice": 1999999,
+              "priceList": "priceList133",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl219_00634192",
+              "store": "219",
+              "listPrice": 1999999,
+              "priceList": "priceList219",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl085_00634192",
+              "store": "085",
+              "listPrice": 1999999,
+              "priceList": "priceList085",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl189_00634192",
+              "store": "189",
+              "listPrice": 1999999,
+              "priceList": "priceList189",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl185_00634192",
+              "store": "185",
+              "listPrice": 1999999,
+              "priceList": "priceList185",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl078_00634192",
+              "store": "078",
+              "listPrice": 1999999,
+              "priceList": "priceList078",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl181_00634192",
+              "store": "181",
+              "listPrice": 1999999,
+              "priceList": "priceList181",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl220_00634192",
+              "store": "220",
+              "listPrice": 1999999,
+              "priceList": "priceList220",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl215_00634192",
+              "store": "215",
+              "listPrice": 1999999,
+              "priceList": "priceList215",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl129_00634192",
+              "store": "129",
+              "listPrice": 1999999,
+              "priceList": "priceList129",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            },
+            {
+              "id": "pl188_00634192",
+              "store": "188",
+              "listPrice": 1999999,
+              "priceList": "priceList188",
+              "saleImage1": "oferta.png",
+              "saleImage2": null,
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 1652891.74
+            }
+          ],
+          "sku_id": "sku00634192",
+          "sku_plu": 634192,
+          "discounts": [
+            {
+              "id": "40271462",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "1 Pago 20%",
+              "regularPrice": null,
+              "discountImage": "/content/images/cdigi/ofertas/comunidad.png",
+              "discountPrice": "$1599999.20",
+              "regularPriceText": "Precio Contado: $1999999"
+            }
+          ],
+          "sale_type": [
+            "Miembros Comunidad",
+            "Todas las Ofertas"
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00634100/00634192.jpg",
+          "product_brand": "PHILCO",
+          "product_is_noa": 1,
+          "sku_description": "Aire Acondicionado Split PHILCO Inverter 6200 Fg 6900 W Frio / Calor Phin73hc2an",
+          "product_main_ean": 7796962037866,
+          "sku_display_name": "Aire Acondicionado Split PHILCO Inverter 6200 Fg 6900 W Frio / Calor Phin73hc2an",
+          "product_weighable": 0,
+          "store_availability": [
+            "056",
+            "060",
+            "061",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "133",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_list_price": 1999999,
+          "product_quantity_step": 0,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00634100/00634192.jpg",
+          "product_format_quantity": 0,
+          "product_unit_of_measure": "UNI",
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00634100/00634192.jpg",
+          "product_minimum_quantity": 0,
+          "discounts_payment_methods": [
+            {
+              "id": "86298373",
+              "comentarios": "",
+              "precioCuota": "$166666.58",
+              "cantidadCuotas": "12",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Aire Acondicionado Split PHILCO Inverter 6200 Fg 6900 W Frio / Calor Phin73hc2an",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers"
+        }
+      },
+      {
+        "matched_terms": [],
+        "data": {
+          "id": "prod00600892",
+          "url": "_/R-00600892-00600892-200",
+          "price": [
+            {
+              "id": "pl061_00600892",
+              "store": "061",
+              "listPrice": 863999,
+              "priceList": "priceList061",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl078_00600892",
+              "store": "078",
+              "listPrice": 889999,
+              "priceList": "priceList078",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl181_00600892",
+              "store": "181",
+              "listPrice": 889999,
+              "priceList": "priceList181",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl092_00600892",
+              "store": "092",
+              "listPrice": 889999,
+              "priceList": "priceList092",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl075_00600892",
+              "store": "075",
+              "listPrice": 889999,
+              "priceList": "priceList075",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl065_00600892",
+              "store": "065",
+              "listPrice": 889999,
+              "priceList": "priceList065",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl091_00600892",
+              "store": "091",
+              "listPrice": 889999,
+              "priceList": "priceList091",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl165_00600892",
+              "store": "165",
+              "listPrice": 889999,
+              "priceList": "priceList165",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl220_00600892",
+              "store": "220",
+              "listPrice": 889999,
+              "priceList": "priceList220",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl204_00600892",
+              "store": "204",
+              "listPrice": 889999,
+              "priceList": "priceList204",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl060_00600892",
+              "store": "060",
+              "listPrice": 863999,
+              "priceList": "priceList060",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 714048.76
+            },
+            {
+              "id": "pl129_00600892",
+              "store": "129",
+              "listPrice": 889999,
+              "priceList": "priceList129",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl063_00600892",
+              "store": "063",
+              "listPrice": 889999,
+              "priceList": "priceList063",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl056_00600892",
+              "store": "056",
+              "listPrice": 889999,
+              "priceList": "priceList056",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl133_00600892",
+              "store": "133",
+              "listPrice": 889999,
+              "priceList": "priceList133",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": null
+            },
+            {
+              "id": "pl209_00600892",
+              "store": "209",
+              "listPrice": 889999,
+              "priceList": "priceList209",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl184_00600892",
+              "store": "184",
+              "listPrice": 889999,
+              "priceList": "priceList184",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl200_00600892",
+              "store": "200",
+              "listPrice": 889999,
+              "priceList": "priceList200",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl188_00600892",
+              "store": "188",
+              "listPrice": 889999,
+              "priceList": "priceList188",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl178_00600892",
+              "store": "178",
+              "listPrice": 889999,
+              "priceList": "priceList178",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl160_00600892",
+              "store": "160",
+              "listPrice": 889999,
+              "priceList": "priceList160",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl189_00600892",
+              "store": "189",
+              "listPrice": 889999,
+              "priceList": "priceList189",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl131_00600892",
+              "store": "131",
+              "listPrice": 889999,
+              "priceList": "priceList131",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl064_00600892",
+              "store": "064",
+              "listPrice": 889999,
+              "priceList": "priceList064",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl085_00600892",
+              "store": "085",
+              "listPrice": 889999,
+              "priceList": "priceList085",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl219_00600892",
+              "store": "219",
+              "listPrice": 889999,
+              "priceList": "priceList219",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl197_00600892",
+              "store": "197",
+              "listPrice": 889999,
+              "priceList": "priceList197",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl107_00600892",
+              "store": "107",
+              "listPrice": 889999,
+              "priceList": "priceList107",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl109_00600892",
+              "store": "109",
+              "listPrice": 889999,
+              "priceList": "priceList109",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl215_00600892",
+              "store": "215",
+              "listPrice": 889999,
+              "priceList": "priceList215",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl090_00600892",
+              "store": "090",
+              "listPrice": 889999,
+              "priceList": "priceList090",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl185_00600892",
+              "store": "185",
+              "listPrice": 889999,
+              "priceList": "priceList185",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl238_00600892",
+              "store": "238",
+              "listPrice": 889999,
+              "priceList": "priceList238",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            },
+            {
+              "id": "pl182_00600892",
+              "store": "182",
+              "listPrice": 889999,
+              "priceList": "priceList182",
+              "saleImage1": "OfertaDigital.png",
+              "saleImage2": "ExclusivoDigital.png",
+              "saleImage3": "CucardaCuotas_Visa_18CSI.png",
+              "formatPrice": null,
+              "priceWithoutTax": 735536.36
+            }
+          ],
+          "sku_id": "sku00600892",
+          "sku_plu": 600892,
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00600800/00600892.jpg",
+          "discounts": [
+            {
+              "id": "40268079",
+              "comments": "No acumulable con otras promos",
+              "takingText": null,
+              "discountText": "20%Dto",
+              "regularPrice": "$889999",
+              "discountImage": null,
+              "discountPrice": "$711999.20",
+              "regularPriceText": "Precio Regular:"
+            }
+          ],
+          "sale_type": [
+            "Exclusivas",
+            "Todas las Ofertas"
+          ],
+          "product_brand": "TOP HOUSE",
+          "product_is_noa": 1,
+          "sku_description": "Aire Acondicionado Split TOP HOUSE 2700 Fg 3200 W Frio / Calor Ths35wcew",
+          "product_main_ean": 7796885016641,
+          "sku_display_name": "Aire Acondicionado Split TOP HOUSE 2700 Fg 3200 W Frio / Calor Ths35wcew",
+          "product_weighable": 0,
+          "product_list_price": 889999,
+          "store_availability": [
+            "056",
+            "060",
+            "061",
+            "063",
+            "064",
+            "065",
+            "075",
+            "078",
+            "085",
+            "090",
+            "091",
+            "092",
+            "107",
+            "109",
+            "129",
+            "131",
+            "133",
+            "160",
+            "165",
+            "178",
+            "181",
+            "182",
+            "184",
+            "185",
+            "188",
+            "189",
+            "197",
+            "200",
+            "204",
+            "209",
+            "215",
+            "219",
+            "220",
+            "238",
+            "710"
+          ],
+          "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00600800/00600892.jpg",
+          "product_format_quantity": 0,
+          "product_minimum_quantity": 0,
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00600800/00600892.jpg",
+          "discounts_payment_methods": [
+            {
+              "id": "86294922",
+              "comentarios": "",
+              "precioCuota": "$59333.27",
+              "cantidadCuotas": "12",
+              "imagenDescuento": "/content/images/cdigi/ofertas/pagando-con-todas-tarjetas.png"
+            }
+          ],
+          "groups": [
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            }
+          ]
+        },
+        "value": "Aire Acondicionado Split TOP HOUSE 2700 Fg 3200 W Frio / Calor Ths35wcew",
+        "is_slotted": false,
+        "labels": {},
+        "strategy": {
+          "id": "bestsellers"
+        }
+      }
+    ],
+    "total_num_results": 10,
+    "pod": {
+      "id": "dias-magicos-electro",
+      "display_name": "Best Sellers",
+      "channels": [
+        "site"
+      ]
+    },
+    "experiments": []
+  },
+  "result_id": "6ff87869-b4a5-47eb-9a68-87400feca1a7",
+  "request": {
+    "section": "Products",
+    "us": [
+      "200",
+      "200"
+    ],
+    "origin_referrer": "/",
+    "pre_filter_expression": {
+      "name": "store_availability",
+      "value": "200"
+    },
+    "features": {
+      "query_items": true,
+      "a_a_test": true,
+      "auto_generated_refined_query_rules": true,
+      "manual_searchandizing": true,
+      "personalization": true,
+      "filter_items": true,
+      "use_reranker_service_for_search": false,
+      "use_reranker_service_for_browse": true,
+      "custom_autosuggest_ui": false,
+      "disable_test_only_global_rules_search": false,
+      "disable_test_only_global_rules_browse": false,
+      "use_enriched_attributes_as_fuzzy_searchable": false,
+      "reranker_transformations_autocomplete": false,
+      "reranker_transformations_search": false,
+      "use_llm_label_sort": false,
+      "use_ces_blending": false,
+      "enable_holdout_groups": false,
+      "enable_campaigns_context_selector_expression": true,
+      "reranker_transformations_browse": false,
+      "refined_tag_rules": true,
+      "disable_test_only_tag_rules": false,
+      "recommendations_merge_allowlist_rules": false,
+      "variation_selection": false
+    },
+    "feature_variants": {
+      "query_items": "query_items_ctr_and_l2r",
+      "a_a_test": null,
+      "auto_generated_refined_query_rules": "default_rules",
+      "manual_searchandizing": null,
+      "personalization": "default_personalization",
+      "filter_items": "filter_items_w_atcs_and_purchases",
+      "use_reranker_service_for_search": null,
+      "use_reranker_service_for_browse": "attribution_v2",
+      "custom_autosuggest_ui": null,
+      "disable_test_only_global_rules_search": null,
+      "disable_test_only_global_rules_browse": null,
+      "use_enriched_attributes_as_fuzzy_searchable": null,
+      "reranker_transformations_autocomplete": null,
+      "reranker_transformations_search": null,
+      "use_llm_label_sort": null,
+      "use_ces_blending": null,
+      "enable_holdout_groups": null,
+      "enable_campaigns_context_selector_expression": null,
+      "reranker_transformations_browse": null,
+      "refined_tag_rules": null,
+      "disable_test_only_tag_rules": null,
+      "recommendations_merge_allowlist_rules": null,
+      "variation_selection": null
+    },
+    "pod_id": "dias-magicos-electro"
+  }
+}
