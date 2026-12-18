@@ -451,8 +451,8 @@
           ],
           "product_list_price": 9999,
           "product_quantity_step": 0,
-          "product_format_quantity": 0,
           "product_unit_of_measure": "KGS",
+          "product_format_quantity": 0,
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00017800/00017834.jpg",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00017800/00017834.jpg",
           "product_minimum_quantity": 0,
@@ -466,17 +466,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00001255",
-              "display_name": "Frescos",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
             {
               "group_id": "catv00001293",
               "display_name": "Pescaderia",
@@ -508,6 +497,17 @@
                 {
                   "id": "catv00001293",
                   "display_name": "Pescaderia"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001255",
+              "display_name": "Frescos",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             }
@@ -937,6 +937,7 @@
           "product_main_ean": 2017934000004,
           "sku_display_name": "Salmon Rosado Filete Con Piel Despinado Congelado X Kg",
           "product_weighable": 1,
+          "product_list_price": 32990,
           "store_availability": [
             "056",
             "063",
@@ -971,11 +972,10 @@
             "238",
             "710"
           ],
-          "product_list_price": 32990,
           "product_quantity_step": 300,
+          "product_unit_of_measure": "KGS",
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00017900/00017934.jpg",
           "product_format_quantity": 0,
-          "product_unit_of_measure": "KGS",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00017900/00017934.jpg",
           "product_minimum_quantity": 300,
           "discounts_payment_methods": [
@@ -988,17 +988,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00001296",
-              "display_name": "Congelados",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
             {
               "group_id": "catv00004501",
               "display_name": "Salmón y Trucha",
@@ -1030,6 +1019,17 @@
                 {
                   "id": "catv00001296",
                   "display_name": "Congelados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001296",
+              "display_name": "Congelados",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             }
@@ -1437,11 +1437,11 @@
               "regularPriceText": "Precio Contado: $39490"
             }
           ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00040100/00040169.jpg",
           "sale_type": [
             "Otras Ofertas",
             "Todas las Ofertas"
           ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00040100/00040169.jpg",
           "product_brand": "NUESTRA PESCADERIA",
           "product_is_noa": 0,
           "sku_description": "Filete De Salmon Rosado Con Piel Despinado Fresco X Kg",
@@ -1473,9 +1473,9 @@
           ],
           "product_list_price": 32990,
           "product_quantity_step": 0,
+          "product_unit_of_measure": "KGS",
           "product_format_quantity": 0,
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00040100/00040169.jpg",
-          "product_unit_of_measure": "KGS",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00040100/00040169.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -1488,17 +1488,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00001255",
-              "display_name": "Frescos",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
             {
               "group_id": "catv00001293",
               "display_name": "Pescaderia",
@@ -1530,6 +1519,17 @@
                 {
                   "id": "catv00001293",
                   "display_name": "Pescaderia"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001255",
+              "display_name": "Frescos",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             }
@@ -1936,6 +1936,10 @@
           ],
           "sku_id": "sku00039688",
           "sku_plu": 39688,
+          "sale_type": [
+            "Otras Ofertas",
+            "Todas las Ofertas"
+          ],
           "discounts": [
             {
               "id": "40293025",
@@ -1948,17 +1952,13 @@
               "regularPriceText": "Precio Contado: $14999"
             }
           ],
-          "sale_type": [
-            "Otras Ofertas",
-            "Todas las Ofertas"
-          ],
           "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00039600/00039688.jpg",
           "product_brand": "NUESTRA PESCADERIA",
           "product_format": "Medida",
           "product_is_noa": 0,
           "sku_description": "Filete De Merluza Despinado Congelado X Kg",
-          "product_main_ean": 2039688000000,
           "sku_display_name": "Filete De Merluza Despinado Congelado X Kg",
+          "product_main_ean": 2039688000000,
           "product_weighable": 1,
           "store_availability": [
             "056",
@@ -1996,11 +1996,11 @@
           ],
           "product_list_price": 11990,
           "product_quantity_step": 0,
-          "product_unit_of_measure": "KGS",
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00039600/00039688.jpg",
           "product_format_quantity": 1,
-          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00039600/00039688.jpg",
+          "product_unit_of_measure": "KGS",
           "product_minimum_quantity": 0,
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00039600/00039688.jpg",
           "discounts_payment_methods": [
             {
               "id": "86333595",
@@ -2011,6 +2011,25 @@
             }
           ],
           "groups": [
+            {
+              "group_id": "catv00004499",
+              "display_name": "Pescado de Mar",
+              "path": "/categoria/catv00001296/catv00003240",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001296",
+                  "display_name": "Congelados"
+                },
+                {
+                  "id": "catv00003240",
+                  "display_name": "Pescaderia"
+                }
+              ]
+            },
             {
               "group_id": "catv00003240",
               "display_name": "Pescaderia",
@@ -2057,25 +2076,6 @@
                 {
                   "id": "categoria",
                   "display_name": "Categorias"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00004499",
-              "display_name": "Pescado de Mar",
-              "path": "/categoria/catv00001296/catv00003240",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001296",
-                  "display_name": "Congelados"
-                },
-                {
-                  "id": "catv00003240",
-                  "display_name": "Pescaderia"
                 }
               ]
             }
@@ -2460,7 +2460,6 @@
           ],
           "sku_id": "sku00013120",
           "sku_plu": 13120,
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00013100/00013120.jpg",
           "discounts": [
             {
               "id": "40292541",
@@ -2473,13 +2472,14 @@
               "regularPriceText": "Precio Contado: $28990"
             }
           ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00013100/00013120.jpg",
           "sale_type": [
             "Otras Ofertas",
             "Todas las Ofertas"
           ],
           "product_brand": ".",
-          "product_is_noa": 0,
           "product_format": "Kilogramo",
+          "product_is_noa": 0,
           "sku_description": "Salmon Rosado Fresco Trozado X Kg",
           "product_main_ean": 2000000131207,
           "sku_display_name": "Salmon Rosado Fresco Trozado X Kg",
@@ -2505,9 +2505,9 @@
             "220"
           ],
           "product_quantity_step": 0,
+          "product_unit_of_measure": "KGS",
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00013100/00013120.jpg",
           "product_format_quantity": 1,
-          "product_unit_of_measure": "KGS",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00013100/00013120.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -2946,6 +2946,7 @@
           ],
           "sku_id": "sku00566026",
           "sku_plu": 566026,
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00566000/00566026.jpg",
           "discounts": [
             {
               "id": "40299164",
@@ -2958,7 +2959,6 @@
               "regularPriceText": "Precio Contado: $16999"
             }
           ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00566000/00566026.jpg",
           "sale_type": [
             "Exclusivas",
             "Todas las Ofertas"
@@ -2967,8 +2967,8 @@
           "product_format": "Kilo",
           "product_is_noa": 0,
           "sku_description": "Salmon Rosado Ahumado Rebanado SUPERBE 200g",
-          "product_main_ean": 7798146700405,
           "sku_display_name": "Salmon Rosado Ahumado Rebanado SUPERBE 200g",
+          "product_main_ean": 7798146700405,
           "product_weighable": 0,
           "store_availability": [
             "056",
@@ -3005,9 +3005,9 @@
           ],
           "product_list_price": 16999,
           "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
           "product_format_quantity": 1,
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00566000/00566026.jpg",
-          "product_unit_of_measure": "UNI",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00566000/00566026.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -3020,40 +3020,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00004499",
-              "display_name": "Pescado de Mar",
-              "path": "/categoria/catv00001296/catv00003240",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001296",
-                  "display_name": "Congelados"
-                },
-                {
-                  "id": "catv00003240",
-                  "display_name": "Pescaderia"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00003240",
-              "display_name": "Pescaderia",
-              "path": "/categoria/catv00001296",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001296",
-                  "display_name": "Congelados"
-                }
-              ]
-            },
             {
               "group_id": "catv00004505",
               "display_name": "Filete",
@@ -3074,6 +3040,40 @@
                 {
                   "id": "catv00004499",
                   "display_name": "Pescado de Mar"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00003240",
+              "display_name": "Pescaderia",
+              "path": "/categoria/catv00001296",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001296",
+                  "display_name": "Congelados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004499",
+              "display_name": "Pescado de Mar",
+              "path": "/categoria/catv00001296/catv00003240",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001296",
+                  "display_name": "Congelados"
+                },
+                {
+                  "id": "catv00003240",
+                  "display_name": "Pescaderia"
                 }
               ]
             },
@@ -3480,11 +3480,6 @@
           ],
           "sku_id": "sku00092064",
           "sku_plu": 92064,
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00092000/00092064.jpg",
-          "sale_type": [
-            "Otras Ofertas",
-            "Todas las Ofertas"
-          ],
           "discounts": [
             {
               "id": "40306149",
@@ -3497,6 +3492,11 @@
               "regularPriceText": "Precio Contado: $37999"
             }
           ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00092000/00092064.jpg",
+          "sale_type": [
+            "Otras Ofertas",
+            "Todas las Ofertas"
+          ],
           "product_brand": "NUESTRA PESCADERIA",
           "product_is_noa": 0,
           "product_format": "Kilogramo",
@@ -3504,6 +3504,7 @@
           "product_main_ean": 2092064000001,
           "sku_display_name": "Camaron Pelado Cocido Ecuatoriano Congelado X Kg",
           "product_weighable": 1,
+          "product_list_price": 29990,
           "store_availability": [
             "056",
             "063",
@@ -3538,10 +3539,9 @@
             "238",
             "710"
           ],
-          "product_list_price": 29990,
           "product_quantity_step": 0,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00092000/00092064.jpg",
           "product_format_quantity": 1,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00092000/00092064.jpg",
           "product_unit_of_measure": "KGS",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00092000/00092064.jpg",
           "product_minimum_quantity": 0,
@@ -4005,6 +4005,7 @@
           "product_main_ean": 2000000126067,
           "sku_display_name": "Filete De Merluzon S/Espina S/Piel Congelado X Kg",
           "product_weighable": 1,
+          "product_list_price": 15999,
           "store_availability": [
             "056",
             "063",
@@ -4038,11 +4039,10 @@
             "220",
             "238"
           ],
-          "product_list_price": 15999,
           "product_quantity_step": 0,
-          "product_format_quantity": 1,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00012600/00012606.jpg",
           "product_unit_of_measure": "KGS",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00012600/00012606.jpg",
+          "product_format_quantity": 1,
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00012600/00012606.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -4055,40 +4055,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00004499",
-              "display_name": "Pescado de Mar",
-              "path": "/categoria/catv00001296/catv00003240",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001296",
-                  "display_name": "Congelados"
-                },
-                {
-                  "id": "catv00003240",
-                  "display_name": "Pescaderia"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00003240",
-              "display_name": "Pescaderia",
-              "path": "/categoria/catv00001296",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001296",
-                  "display_name": "Congelados"
-                }
-              ]
-            },
             {
               "group_id": "catv00004505",
               "display_name": "Filete",
@@ -4109,6 +4075,40 @@
                 {
                   "id": "catv00004499",
                   "display_name": "Pescado de Mar"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00003240",
+              "display_name": "Pescaderia",
+              "path": "/categoria/catv00001296",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001296",
+                  "display_name": "Congelados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004499",
+              "display_name": "Pescado de Mar",
+              "path": "/categoria/catv00001296/catv00003240",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001296",
+                  "display_name": "Congelados"
+                },
+                {
+                  "id": "catv00003240",
+                  "display_name": "Pescaderia"
                 }
               ]
             },
@@ -4526,6 +4526,11 @@
           ],
           "sku_id": "sku00080592",
           "sku_plu": 80592,
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00080500/00080592.jpg",
+          "sale_type": [
+            "Exclusivas",
+            "Todas las Ofertas"
+          ],
           "discounts": [
             {
               "id": "40298501",
@@ -4538,17 +4543,13 @@
               "regularPriceText": "Precio Contado: $39999"
             }
           ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00080500/00080592.jpg",
-          "sale_type": [
-            "Exclusivas",
-            "Todas las Ofertas"
-          ],
           "product_brand": "NUESTRA PESCADERIA",
           "product_is_noa": 0,
           "sku_description": "Langostino Pelado Crudo Grande Congelado X Kg",
-          "product_main_ean": 2080592000006,
           "sku_display_name": "Langostino Pelado Crudo Grande Congelado X Kg",
+          "product_main_ean": 2080592000006,
           "product_weighable": 1,
+          "product_list_price": 39999,
           "store_availability": [
             "056",
             "063",
@@ -4583,11 +4584,10 @@
             "238",
             "710"
           ],
-          "product_list_price": 39999,
           "product_quantity_step": 0,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00080500/00080592.jpg",
           "product_format_quantity": 0,
           "product_unit_of_measure": "KGS",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00080500/00080592.jpg",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00080500/00080592.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -4612,21 +4612,6 @@
               ]
             },
             {
-              "group_id": "catv00003240",
-              "display_name": "Pescaderia",
-              "path": "/categoria/catv00001296",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001296",
-                  "display_name": "Congelados"
-                }
-              ]
-            },
-            {
               "group_id": "catv00003760",
               "display_name": "Mariscos",
               "path": "/categoria/catv00001296/catv00003240",
@@ -4642,6 +4627,21 @@
                 {
                   "id": "catv00003240",
                   "display_name": "Pescaderia"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00003240",
+              "display_name": "Pescaderia",
+              "path": "/categoria/catv00001296",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001296",
+                  "display_name": "Congelados"
                 }
               ]
             }
@@ -5037,6 +5037,11 @@
           ],
           "sku_id": "sku00196777",
           "sku_plu": 196777,
+          "sale_type": [
+            "Otras Ofertas",
+            "Todas las Ofertas"
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00196700/00196777.jpg",
           "discounts": [
             {
               "id": "40289431",
@@ -5049,18 +5054,14 @@
               "regularPriceText": "Precio Contado: $6999"
             }
           ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00196700/00196777.jpg",
-          "sale_type": [
-            "Otras Ofertas",
-            "Todas las Ofertas"
-          ],
           "product_brand": "KANIKAMA",
           "product_format": "Kilo",
           "product_is_noa": 0,
           "sku_description": "Varitas De Surimi Kanikama Sabor Natural 250 Gr",
-          "product_main_ean": 7790947009909,
           "sku_display_name": "Varitas De Surimi Kanikama Sabor Natural 250 Gr",
+          "product_main_ean": 7790947009909,
           "product_weighable": 0,
+          "product_list_price": 5599,
           "store_availability": [
             "056",
             "063",
@@ -5094,11 +5095,10 @@
             "220",
             "238"
           ],
-          "product_list_price": 5599,
           "product_quantity_step": 0,
-          "product_format_quantity": 1,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00196700/00196777.jpg",
           "product_unit_of_measure": "UNI",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00196700/00196777.jpg",
+          "product_format_quantity": 1,
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00196700/00196777.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -5131,6 +5131,17 @@
               ]
             },
             {
+              "group_id": "catv00001296",
+              "display_name": "Congelados",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
               "group_id": "catv00003240",
               "display_name": "Pescaderia",
               "path": "/categoria/catv00001296",
@@ -5142,17 +5153,6 @@
                 {
                   "id": "catv00001296",
                   "display_name": "Congelados"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00001296",
-              "display_name": "Congelados",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
                 }
               ]
             }
@@ -5176,7 +5176,7 @@
     },
     "experiments": []
   },
-  "result_id": "afcd972d-19f4-43ff-9e24-5838c5e1c83d",
+  "result_id": "da659d0c-fb9a-4385-83f5-b53ba933da1b",
   "request": {
     "section": "Products",
     "us": [
@@ -5201,17 +5201,17 @@
       "disable_test_only_global_rules_search": false,
       "disable_test_only_global_rules_browse": false,
       "use_enriched_attributes_as_fuzzy_searchable": false,
-      "use_ces_blending": false,
-      "reranker_transformations_search": false,
+      "enable_holdout_groups": false,
+      "reranker_transformations_browse": false,
+      "recommendations_merge_allowlist_rules": false,
       "disable_test_only_tag_rules": false,
       "use_llm_label_sort": false,
-      "recommendations_merge_allowlist_rules": false,
-      "reranker_transformations_browse": false,
-      "refined_tag_rules": true,
-      "enable_holdout_groups": false,
-      "variation_selection": false,
       "enable_campaigns_context_selector_expression": true,
-      "reranker_transformations_autocomplete": false
+      "use_ces_blending": false,
+      "reranker_transformations_autocomplete": false,
+      "refined_tag_rules": true,
+      "reranker_transformations_search": false,
+      "variation_selection": false
     },
     "feature_variants": {
       "query_items": "query_items_ctr_and_l2r",
@@ -5226,17 +5226,17 @@
       "disable_test_only_global_rules_search": null,
       "disable_test_only_global_rules_browse": null,
       "use_enriched_attributes_as_fuzzy_searchable": null,
-      "use_ces_blending": null,
-      "reranker_transformations_search": null,
+      "enable_holdout_groups": null,
+      "reranker_transformations_browse": null,
+      "recommendations_merge_allowlist_rules": null,
       "disable_test_only_tag_rules": null,
       "use_llm_label_sort": null,
-      "recommendations_merge_allowlist_rules": null,
-      "reranker_transformations_browse": null,
-      "refined_tag_rules": null,
-      "enable_holdout_groups": null,
-      "variation_selection": null,
       "enable_campaigns_context_selector_expression": null,
-      "reranker_transformations_autocomplete": null
+      "use_ces_blending": null,
+      "reranker_transformations_autocomplete": null,
+      "refined_tag_rules": null,
+      "reranker_transformations_search": null,
+      "variation_selection": null
     },
     "pod_id": "carrusel-de-pescaderia-home"
   }

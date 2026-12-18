@@ -373,7 +373,6 @@
           ],
           "sku_id": "sku00013706",
           "sku_plu": 13706,
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00013700/00013706.jpg",
           "discounts": [
             {
               "id": "40286155",
@@ -390,14 +389,14 @@
             "Otras Ofertas",
             "Todas las Ofertas"
           ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00013700/00013706.jpg",
           "product_brand": "COTO",
-          "product_is_noa": 0,
           "product_format": "Kilogramo",
+          "product_is_noa": 0,
           "sku_description": "Tabla De Quesos Especiales COTO x Kg",
           "product_main_ean": 2000000137063,
           "sku_display_name": "Tabla De Quesos Especiales COTO x Kg",
           "product_weighable": 1,
-          "product_list_price": 24999,
           "store_availability": [
             "056",
             "063",
@@ -431,10 +430,11 @@
             "220",
             "238"
           ],
+          "product_list_price": 24999,
           "product_quantity_step": 1000,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00013700/00013706.jpg",
-          "product_format_quantity": 1,
           "product_unit_of_measure": "KGS",
+          "product_format_quantity": 1,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00013700/00013706.jpg",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00013700/00013706.jpg",
           "product_minimum_quantity": 1000,
           "discounts_payment_methods": [
@@ -459,6 +459,17 @@
                 {
                   "id": "catv00001255",
                   "display_name": "Frescos"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001255",
+              "display_name": "Frescos",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             },
@@ -501,17 +512,6 @@
                 {
                   "id": "catv00004560",
                   "display_name": "Quesos Especiales"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00001255",
-              "display_name": "Frescos",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
                 }
               ]
             }
@@ -908,11 +908,11 @@
               "regularPriceText": "Precio Contado: $22999"
             }
           ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00013700/00013707.jpg",
           "sale_type": [
             "Otras Ofertas",
             "Todas las Ofertas"
           ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00013700/00013707.jpg",
           "product_brand": "COTO",
           "product_format": "Kilogramo",
           "product_is_noa": 0,
@@ -920,6 +920,7 @@
           "product_main_ean": 2000000137070,
           "sku_display_name": "Tabla de Quesos Tradicionales COTO x Kg",
           "product_weighable": 1,
+          "product_list_price": 22999,
           "store_availability": [
             "056",
             "063",
@@ -953,7 +954,6 @@
             "220",
             "238"
           ],
-          "product_list_price": 22999,
           "product_quantity_step": 1000,
           "product_unit_of_measure": "KGS",
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00013700/00013707.jpg",
@@ -970,36 +970,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00001255",
-              "display_name": "Frescos",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00004560",
-              "display_name": "Quesos Especiales",
-              "path": "/categoria/catv00001255/catv00003769",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001255",
-                  "display_name": "Frescos"
-                },
-                {
-                  "id": "catv00003769",
-                  "display_name": "Quesos"
-                }
-              ]
-            },
             {
               "group_id": "catv00005349",
               "display_name": "Tablas",
@@ -1024,6 +994,17 @@
               ]
             },
             {
+              "group_id": "catv00001255",
+              "display_name": "Frescos",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
               "group_id": "catv00003769",
               "display_name": "Quesos",
               "path": "/categoria/catv00001255",
@@ -1035,6 +1016,25 @@
                 {
                   "id": "catv00001255",
                   "display_name": "Frescos"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004560",
+              "display_name": "Quesos Especiales",
+              "path": "/categoria/catv00001255/catv00003769",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00003769",
+                  "display_name": "Quesos"
                 }
               ]
             }
@@ -1419,6 +1419,11 @@
           ],
           "sku_id": "sku00045261",
           "sku_plu": 45261,
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00045200/00045261.jpg",
+          "sale_type": [
+            "Otras Ofertas",
+            "Todas las Ofertas"
+          ],
           "discounts": [
             {
               "id": "40305134",
@@ -1431,14 +1436,9 @@
               "regularPriceText": "Precio Contado: $35199"
             }
           ],
-          "sale_type": [
-            "Otras Ofertas",
-            "Todas las Ofertas"
-          ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00045200/00045261.jpg",
           "product_brand": "COTO",
-          "product_format": "Kilogramo",
           "product_is_noa": 0,
+          "product_format": "Kilogramo",
           "sku_description": "Tabla De Fiambres Variada COTO x Kg",
           "sku_display_name": "Tabla De Fiambres Variada COTO x Kg",
           "product_main_ean": 2000000452616,
@@ -1479,9 +1479,9 @@
             "710"
           ],
           "product_quantity_step": 1000,
+          "product_format_quantity": 1,
           "product_unit_of_measure": "KGS",
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00045200/00045261.jpg",
-          "product_format_quantity": 1,
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00045200/00045261.jpg",
           "product_minimum_quantity": 1000,
           "discounts_payment_methods": [
@@ -1494,6 +1494,25 @@
             }
           ],
           "groups": [
+            {
+              "group_id": "catv00003333",
+              "display_name": "Fiambres",
+              "path": "/categoria/catv00001255/catv00001299",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001299",
+                  "display_name": "Fiambres"
+                }
+              ]
+            },
             {
               "group_id": "catv00003409",
               "display_name": "Tabla de Fiambres",
@@ -1540,25 +1559,6 @@
                 {
                   "id": "categoria",
                   "display_name": "Categorias"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00003333",
-              "display_name": "Fiambres",
-              "path": "/categoria/catv00001255/catv00001299",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001255",
-                  "display_name": "Frescos"
-                },
-                {
-                  "id": "catv00001299",
-                  "display_name": "Fiambres"
                 }
               ]
             }
@@ -1961,13 +1961,12 @@
           ],
           "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00045200/00045260.jpg",
           "product_brand": "COTO",
-          "product_is_noa": 0,
           "product_format": "Kilogramo",
+          "product_is_noa": 0,
           "sku_description": "Tabla De Fiambres Tradicional COTO x Kg",
           "product_main_ean": 2000000452609,
           "sku_display_name": "Tabla De Fiambres Tradicional COTO x Kg",
           "product_weighable": 1,
-          "product_list_price": 26999,
           "store_availability": [
             "056",
             "063",
@@ -2002,12 +2001,13 @@
             "238",
             "710"
           ],
+          "product_list_price": 26999,
           "product_quantity_step": 1000,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00045200/00045260.jpg",
-          "product_format_quantity": 1,
           "product_unit_of_measure": "KGS",
-          "product_minimum_quantity": 1000,
+          "product_format_quantity": 1,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00045200/00045260.jpg",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00045200/00045260.jpg",
+          "product_minimum_quantity": 1000,
           "discounts_payment_methods": [
             {
               "id": "86353016",
@@ -2038,29 +2038,6 @@
               ]
             },
             {
-              "group_id": "catv00003409",
-              "display_name": "Tabla de Fiambres",
-              "path": "/categoria/catv00001255/catv00001299/catv00003333",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001255",
-                  "display_name": "Frescos"
-                },
-                {
-                  "id": "catv00001299",
-                  "display_name": "Fiambres"
-                },
-                {
-                  "id": "catv00003333",
-                  "display_name": "Fiambres"
-                }
-              ]
-            },
-            {
               "group_id": "catv00001255",
               "display_name": "Frescos",
               "path": "/categoria",
@@ -2083,6 +2060,29 @@
                 {
                   "id": "catv00001255",
                   "display_name": "Frescos"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00003409",
+              "display_name": "Tabla de Fiambres",
+              "path": "/categoria/catv00001255/catv00001299/catv00003333",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001299",
+                  "display_name": "Fiambres"
+                },
+                {
+                  "id": "catv00003333",
+                  "display_name": "Fiambres"
                 }
               ]
             }
@@ -2467,11 +2467,6 @@
           ],
           "sku_id": "sku00045262",
           "sku_plu": 45262,
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00045200/00045262.jpg",
-          "sale_type": [
-            "Otras Ofertas",
-            "Todas las Ofertas"
-          ],
           "discounts": [
             {
               "id": "40287454",
@@ -2484,6 +2479,11 @@
               "regularPriceText": "Precio Contado: $35749"
             }
           ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00045200/00045262.jpg",
+          "sale_type": [
+            "Otras Ofertas",
+            "Todas las Ofertas"
+          ],
           "product_brand": "COTO",
           "product_is_noa": 0,
           "product_format": "Kilogramo",
@@ -2491,6 +2491,7 @@
           "product_main_ean": 2000000452623,
           "sku_display_name": "Tabla De Fiambres Premium COTO x Kg",
           "product_weighable": 1,
+          "product_list_price": 26799,
           "store_availability": [
             "056",
             "063",
@@ -2525,10 +2526,9 @@
             "238",
             "710"
           ],
-          "product_list_price": 26799,
           "product_quantity_step": 1000,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00045200/00045262.jpg",
           "product_format_quantity": 1,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00045200/00045262.jpg",
           "product_unit_of_measure": "KGS",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00045200/00045262.jpg",
           "product_minimum_quantity": 1000,
@@ -2542,36 +2542,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00003333",
-              "display_name": "Fiambres",
-              "path": "/categoria/catv00001255/catv00001299",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001255",
-                  "display_name": "Frescos"
-                },
-                {
-                  "id": "catv00001299",
-                  "display_name": "Fiambres"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00001255",
-              "display_name": "Frescos",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
             {
               "group_id": "catv00003409",
               "display_name": "Tabla de Fiambres",
@@ -2596,6 +2566,25 @@
               ]
             },
             {
+              "group_id": "catv00003333",
+              "display_name": "Fiambres",
+              "path": "/categoria/catv00001255/catv00001299",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001255",
+                  "display_name": "Frescos"
+                },
+                {
+                  "id": "catv00001299",
+                  "display_name": "Fiambres"
+                }
+              ]
+            },
+            {
               "group_id": "catv00001299",
               "display_name": "Fiambres",
               "path": "/categoria/catv00001255",
@@ -2607,6 +2596,17 @@
                 {
                   "id": "catv00001255",
                   "display_name": "Frescos"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001255",
+              "display_name": "Frescos",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             }
@@ -3003,10 +3003,6 @@
           "sku_id": "sku00009696",
           "sku_plu": 9696,
           "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00009600/00009696.jpg",
-          "sale_type": [
-            "Hasta 40% DTO!!",
-            "Todas las Ofertas"
-          ],
           "discounts": [
             {
               "id": "40291132",
@@ -3019,12 +3015,16 @@
               "regularPriceText": "Precio Contado: $4893"
             }
           ],
+          "sale_type": [
+            "Hasta 40% DTO!!",
+            "Todas las Ofertas"
+          ],
           "product_brand": "CORONA",
-          "product_is_noa": 0,
           "product_format": "Litro",
+          "product_is_noa": 0,
           "sku_description": "Cerveza CORONA Porron 330 Cc",
-          "product_main_ean": 7792798003709,
           "sku_display_name": "Cerveza CORONA Porron 330 Cc",
+          "product_main_ean": 7792798003709,
           "product_weighable": 0,
           "store_availability": [
             "056",
@@ -3061,9 +3061,9 @@
           ],
           "product_list_price": 4893,
           "product_quantity_step": 0,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00009600/00009696.jpg",
-          "product_format_quantity": 1,
           "product_unit_of_measure": "UNI",
+          "product_format_quantity": 1,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00009600/00009696.jpg",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00009600/00009696.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -3077,20 +3077,9 @@
           ],
           "groups": [
             {
-              "group_id": "catv00001256",
-              "display_name": "Bebidas",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00001300",
-              "display_name": "Bebidas con Alcohol",
-              "path": "/categoria/catv00001256",
+              "group_id": "catv00001527",
+              "display_name": "Cerveza",
+              "path": "/categoria/catv00001256/catv00001300",
               "path_list": [
                 {
                   "id": "categoria",
@@ -3099,6 +3088,10 @@
                 {
                   "id": "catv00001256",
                   "display_name": "Bebidas"
+                },
+                {
+                  "id": "catv00001300",
+                  "display_name": "Bebidas con Alcohol"
                 }
               ]
             },
@@ -3130,9 +3123,9 @@
               ]
             },
             {
-              "group_id": "catv00001527",
-              "display_name": "Cerveza",
-              "path": "/categoria/catv00001256/catv00001300",
+              "group_id": "catv00001300",
+              "display_name": "Bebidas con Alcohol",
+              "path": "/categoria/catv00001256",
               "path_list": [
                 {
                   "id": "categoria",
@@ -3141,10 +3134,6 @@
                 {
                   "id": "catv00001256",
                   "display_name": "Bebidas"
-                },
-                {
-                  "id": "catv00001300",
-                  "display_name": "Bebidas con Alcohol"
                 }
               ]
             },
@@ -3168,6 +3157,17 @@
                 {
                   "id": "catv00001527",
                   "display_name": "Cerveza"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001256",
+              "display_name": "Bebidas",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             }
@@ -3564,6 +3564,11 @@
           ],
           "sku_id": "sku00288571",
           "sku_plu": 288571,
+          "sale_type": [
+            "2X1",
+            "Todas las Ofertas"
+          ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00288500/00288571.jpg",
           "discounts": [
             {
               "id": "40291276",
@@ -3576,11 +3581,6 @@
               "regularPriceText": "Precio Contado: $4256"
             }
           ],
-          "sale_type": [
-            "2X1",
-            "Todas las Ofertas"
-          ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00288500/00288571.jpg",
           "product_brand": "GROLSCH",
           "product_format": "Litro",
           "product_is_noa": 0,
@@ -3639,21 +3639,6 @@
           ],
           "groups": [
             {
-              "group_id": "catv00001300",
-              "display_name": "Bebidas con Alcohol",
-              "path": "/categoria/catv00001256",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001256",
-                  "display_name": "Bebidas"
-                }
-              ]
-            },
-            {
               "group_id": "catv00001527",
               "display_name": "Cerveza",
               "path": "/categoria/catv00001256/catv00001300",
@@ -3669,6 +3654,32 @@
                 {
                   "id": "catv00001300",
                   "display_name": "Bebidas con Alcohol"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001256",
+              "display_name": "Bebidas",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001300",
+              "display_name": "Bebidas con Alcohol",
+              "path": "/categoria/catv00001256",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001256",
+                  "display_name": "Bebidas"
                 }
               ]
             },
@@ -3719,17 +3730,6 @@
                 {
                   "id": "catv00004488",
                   "display_name": "Cervezas"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00001256",
-              "display_name": "Bebidas",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
                 }
               ]
             }
@@ -4148,18 +4148,18 @@
               "regularPriceText": null
             }
           ],
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00049900/00049950.jpg",
           "sale_type": [
             "Hasta 40% DTO!!",
             "Miembros Comunidad",
             "Todas las Ofertas"
           ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00049900/00049950.jpg",
           "product_brand": "HEINEKEN",
           "product_format": "Litro",
           "product_is_noa": 0,
           "sku_description": "Cerveza Lager HEINEKEN Lata 473 Cc",
-          "sku_display_name": "Cerveza Lager HEINEKEN Lata 473 Cc",
           "product_main_ean": 7793147009199,
+          "sku_display_name": "Cerveza Lager HEINEKEN Lata 473 Cc",
           "product_weighable": 0,
           "product_list_price": 4470,
           "store_availability": [
@@ -4212,21 +4212,6 @@
           ],
           "groups": [
             {
-              "group_id": "catv00001300",
-              "display_name": "Bebidas con Alcohol",
-              "path": "/categoria/catv00001256",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001256",
-                  "display_name": "Bebidas"
-                }
-              ]
-            },
-            {
               "group_id": "catv00001527",
               "display_name": "Cerveza",
               "path": "/categoria/catv00001256/catv00001300",
@@ -4269,6 +4254,32 @@
               ]
             },
             {
+              "group_id": "catv00001256",
+              "display_name": "Bebidas",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001300",
+              "display_name": "Bebidas con Alcohol",
+              "path": "/categoria/catv00001256",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001256",
+                  "display_name": "Bebidas"
+                }
+              ]
+            },
+            {
               "group_id": "catv00004912",
               "display_name": "Cervezas con Alcohol",
               "path": "/categoria/catv00001256/catv00001300/catv00001527/catv00004488",
@@ -4292,17 +4303,6 @@
                 {
                   "id": "catv00004488",
                   "display_name": "Cervezas"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00001256",
-              "display_name": "Bebidas",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
                 }
               ]
             }
@@ -4688,6 +4688,11 @@
           ],
           "sku_id": "sku00578893",
           "sku_plu": 578893,
+          "sale_type": [
+            "Hasta 40% DTO!!",
+            "Miembros Comunidad",
+            "Todas las Ofertas"
+          ],
           "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00578800/00578893.jpg",
           "discounts": [
             {
@@ -4711,17 +4716,12 @@
               "regularPriceText": null
             }
           ],
-          "sale_type": [
-            "Hasta 40% DTO!!",
-            "Miembros Comunidad",
-            "Todas las Ofertas"
-          ],
           "product_brand": "AMSTEL",
-          "product_is_noa": 0,
           "product_format": "Litro",
+          "product_is_noa": 0,
           "sku_description": "Cerveza Lager Pura Malta Amstel 473ml",
-          "product_main_ean": 7793147573546,
           "sku_display_name": "Cerveza Lager Pura Malta Amstel 473ml",
+          "product_main_ean": 7793147573546,
           "product_weighable": 0,
           "product_list_price": 2940,
           "store_availability": [
@@ -4758,9 +4758,9 @@
             "238"
           ],
           "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00578800/00578893.jpg",
           "product_format_quantity": 1,
-          "product_unit_of_measure": "UNI",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00578800/00578893.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -4773,17 +4773,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00001256",
-              "display_name": "Bebidas",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
             {
               "group_id": "catv00001527",
               "display_name": "Cerveza",
@@ -4804,9 +4793,20 @@
               ]
             },
             {
-              "group_id": "catv00004912",
-              "display_name": "Cervezas con Alcohol",
-              "path": "/categoria/catv00001256/catv00001300/catv00001527/catv00004488",
+              "group_id": "catv00001256",
+              "display_name": "Bebidas",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001300",
+              "display_name": "Bebidas con Alcohol",
+              "path": "/categoria/catv00001256",
               "path_list": [
                 {
                   "id": "categoria",
@@ -4815,18 +4815,6 @@
                 {
                   "id": "catv00001256",
                   "display_name": "Bebidas"
-                },
-                {
-                  "id": "catv00001300",
-                  "display_name": "Bebidas con Alcohol"
-                },
-                {
-                  "id": "catv00001527",
-                  "display_name": "Cerveza"
-                },
-                {
-                  "id": "catv00004488",
-                  "display_name": "Cervezas"
                 }
               ]
             },
@@ -4854,9 +4842,9 @@
               ]
             },
             {
-              "group_id": "catv00001300",
-              "display_name": "Bebidas con Alcohol",
-              "path": "/categoria/catv00001256",
+              "group_id": "catv00004912",
+              "display_name": "Cervezas con Alcohol",
+              "path": "/categoria/catv00001256/catv00001300/catv00001527/catv00004488",
               "path_list": [
                 {
                   "id": "categoria",
@@ -4865,6 +4853,18 @@
                 {
                   "id": "catv00001256",
                   "display_name": "Bebidas"
+                },
+                {
+                  "id": "catv00001300",
+                  "display_name": "Bebidas con Alcohol"
+                },
+                {
+                  "id": "catv00001527",
+                  "display_name": "Cerveza"
+                },
+                {
+                  "id": "catv00004488",
+                  "display_name": "Cervezas"
                 }
               ]
             }
@@ -5261,6 +5261,7 @@
           ],
           "sku_id": "sku00047101",
           "sku_plu": 47101,
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00047100/00047101.jpg",
           "discounts": [
             {
               "id": "40310277",
@@ -5283,7 +5284,6 @@
               "regularPriceText": null
             }
           ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00047100/00047101.jpg",
           "sale_type": [
             "Hasta 40% DTO!!",
             "Miembros Comunidad",
@@ -5293,8 +5293,8 @@
           "product_format": "Litro",
           "product_is_noa": 0,
           "sku_description": "Cerveza Lager HEINEKEN Botella 1 L",
-          "product_main_ean": 7793147000899,
           "sku_display_name": "Cerveza Lager HEINEKEN Botella 1 L",
+          "product_main_ean": 7793147000899,
           "product_weighable": 0,
           "store_availability": [
             "056",
@@ -5331,9 +5331,9 @@
           ],
           "product_list_price": 7460,
           "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
           "product_format_quantity": 1,
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00047100/00047101.jpg",
-          "product_unit_of_measure": "UNI",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00047100/00047101.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -5346,44 +5346,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00004488",
-              "display_name": "Cervezas",
-              "path": "/categoria/catv00001256/catv00001300/catv00001527",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001256",
-                  "display_name": "Bebidas"
-                },
-                {
-                  "id": "catv00001300",
-                  "display_name": "Bebidas con Alcohol"
-                },
-                {
-                  "id": "catv00001527",
-                  "display_name": "Cerveza"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00001300",
-              "display_name": "Bebidas con Alcohol",
-              "path": "/categoria/catv00001256",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001256",
-                  "display_name": "Bebidas"
-                }
-              ]
-            },
             {
               "group_id": "catv00001527",
               "display_name": "Cerveza",
@@ -5400,17 +5362,6 @@
                 {
                   "id": "catv00001300",
                   "display_name": "Bebidas con Alcohol"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00001256",
-              "display_name": "Bebidas",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
                 }
               ]
             },
@@ -5440,6 +5391,55 @@
                   "display_name": "Cervezas"
                 }
               ]
+            },
+            {
+              "group_id": "catv00001300",
+              "display_name": "Bebidas con Alcohol",
+              "path": "/categoria/catv00001256",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001256",
+                  "display_name": "Bebidas"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004488",
+              "display_name": "Cervezas",
+              "path": "/categoria/catv00001256/catv00001300/catv00001527",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001256",
+                  "display_name": "Bebidas"
+                },
+                {
+                  "id": "catv00001300",
+                  "display_name": "Bebidas con Alcohol"
+                },
+                {
+                  "id": "catv00001527",
+                  "display_name": "Cerveza"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001256",
+              "display_name": "Bebidas",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
             }
           ]
         },
@@ -5462,7 +5462,7 @@
     },
     "experiments": []
   },
-  "result_id": "ce3bce24-1a34-4696-87ee-f9adbfa80550",
+  "result_id": "a967e83a-916c-4f42-aeab-33d0d090b106",
   "request": {
     "section": "Products",
     "us": [
@@ -5488,16 +5488,16 @@
       "disable_test_only_global_rules_browse": false,
       "use_enriched_attributes_as_fuzzy_searchable": false,
       "enable_campaigns_context_selector_expression": true,
-      "refined_tag_rules": true,
-      "use_llm_label_sort": false,
-      "reranker_transformations_browse": false,
-      "enable_holdout_groups": false,
-      "use_ces_blending": false,
-      "recommendations_merge_allowlist_rules": false,
       "reranker_transformations_autocomplete": false,
-      "disable_test_only_tag_rules": false,
+      "reranker_transformations_browse": false,
       "variation_selection": false,
-      "reranker_transformations_search": false
+      "disable_test_only_tag_rules": false,
+      "use_llm_label_sort": false,
+      "recommendations_merge_allowlist_rules": false,
+      "enable_holdout_groups": false,
+      "reranker_transformations_search": false,
+      "use_ces_blending": false,
+      "refined_tag_rules": true
     },
     "feature_variants": {
       "query_items": "query_items_ctr_and_l2r",
@@ -5513,16 +5513,16 @@
       "disable_test_only_global_rules_browse": null,
       "use_enriched_attributes_as_fuzzy_searchable": null,
       "enable_campaigns_context_selector_expression": null,
-      "refined_tag_rules": null,
-      "use_llm_label_sort": null,
-      "reranker_transformations_browse": null,
-      "enable_holdout_groups": null,
-      "use_ces_blending": null,
-      "recommendations_merge_allowlist_rules": null,
       "reranker_transformations_autocomplete": null,
-      "disable_test_only_tag_rules": null,
+      "reranker_transformations_browse": null,
       "variation_selection": null,
-      "reranker_transformations_search": null
+      "disable_test_only_tag_rules": null,
+      "use_llm_label_sort": null,
+      "recommendations_merge_allowlist_rules": null,
+      "enable_holdout_groups": null,
+      "reranker_transformations_search": null,
+      "use_ces_blending": null,
+      "refined_tag_rules": null
     },
     "pod_id": "picadas-home-131126"
   }

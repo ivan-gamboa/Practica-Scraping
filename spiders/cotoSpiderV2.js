@@ -10,7 +10,6 @@ async function saveJson(filePath, data) {
 }
 
 async function fetchCoto(url, seccion) {
-    const name = seccion;
     try {
         const response = await fetch(url, {
             headers: {
@@ -26,7 +25,7 @@ async function fetchCoto(url, seccion) {
 
         // Lo guardo para tener un modelo en donde probar cosas sin llamar a la API 500 veces, 
         // aparte dsp puedo verificar los datos q me trae el parser
-        await saveJson(path.join(__dirname, '..', 'data', `${name}.json`), data);
+        await saveJson(path.join(__dirname, '..', 'data', `${seccion}.json`), data);
 
         return data;
     }

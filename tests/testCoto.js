@@ -5,7 +5,7 @@ const parseCoto = require('../parsers/parserCoto.js')
 
 async function testCoto() {
     try {
-        const filePath = path.join(__dirname, '..', 'data', 'sample-bestsellers.json')
+        const filePath = path.join(__dirname, '..', 'data', 'electro-bestsellers.json')
         const text = await fs.readFile(filePath, 'utf8');
         const data = await JSON.parse(text);
         const array = await parseCoto(data)

@@ -404,9 +404,10 @@
           "product_brand": "BGH",
           "product_is_noa": 1,
           "sku_description": "Aire Acondicionado Split BGH Inverter 4500 Fg 5400 W Frio / Calor Bsi53wcgt",
-          "product_main_ean": 7796885455716,
           "sku_display_name": "Aire Acondicionado Split BGH Inverter 4500 Fg 5400 W Frio / Calor Bsi53wcgt",
+          "product_main_ean": 7796885455716,
           "product_weighable": 0,
+          "product_list_price": 1549999,
           "store_availability": [
             "056",
             "060",
@@ -444,11 +445,10 @@
             "238",
             "710"
           ],
-          "product_list_price": 1549999,
           "product_quantity_step": 0,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00534600/00534604.jpg",
           "product_format_quantity": 0,
           "product_unit_of_measure": "UNI",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00534600/00534604.jpg",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00534600/00534604.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -469,29 +469,6 @@
                 {
                   "id": "categoria",
                   "display_name": "Categorias"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00002348",
-              "display_name": "Aires Acondicionados Split",
-              "path": "/categoria/catv00001990/catv00002000/catv00004492",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001990",
-                  "display_name": "Electro"
-                },
-                {
-                  "id": "catv00002000",
-                  "display_name": "Climatización"
-                },
-                {
-                  "id": "catv00004492",
-                  "display_name": "Aires Acondicionados"
                 }
               ]
             },
@@ -526,6 +503,29 @@
                 {
                   "id": "catv00001990",
                   "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
                 }
               ]
             }
@@ -899,6 +899,10 @@
           ],
           "sku_id": "sku00637539",
           "sku_plu": 637539,
+          "sale_type": [
+            "Miembros Comunidad",
+            "Todas las Ofertas"
+          ],
           "discounts": [
             {
               "id": "40317785",
@@ -911,18 +915,13 @@
               "regularPriceText": "Precio Contado: $1299999"
             }
           ],
-          "sale_type": [
-            "Miembros Comunidad",
-            "Todas las Ofertas"
-          ],
           "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00637500/00637539.jpg",
           "product_brand": "RCA",
           "product_is_noa": 1,
           "sku_description": "Aire Acondicionado Split RCA Inverter 5000 Fg 5200 W Frio / Calor Aahp5800inv-f",
-          "product_main_ean": 7796941231131,
           "sku_display_name": "Aire Acondicionado Split RCA Inverter 5000 Fg 5200 W Frio / Calor Aahp5800inv-f",
+          "product_main_ean": 7796941231131,
           "product_weighable": 0,
-          "product_list_price": 1299999,
           "store_availability": [
             "056",
             "060",
@@ -960,6 +959,7 @@
             "238",
             "710"
           ],
+          "product_list_price": 1299999,
           "product_quantity_step": 0,
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00637500/00637539.jpg",
           "product_format_quantity": 0,
@@ -976,6 +976,21 @@
             }
           ],
           "groups": [
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
             {
               "group_id": "catv00002348",
               "display_name": "Aires Acondicionados Split",
@@ -1000,32 +1015,6 @@
               ]
             },
             {
-              "group_id": "catv00002000",
-              "display_name": "Climatización",
-              "path": "/categoria/catv00001990",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001990",
-                  "display_name": "Electro"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00001990",
-              "display_name": "Electro",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
-            {
               "group_id": "catv00004492",
               "display_name": "Aires Acondicionados",
               "path": "/categoria/catv00001990/catv00002000",
@@ -1041,6 +1030,17 @@
                 {
                   "id": "catv00002000",
                   "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             }
@@ -1414,6 +1414,7 @@
           ],
           "sku_id": "sku00635347",
           "sku_plu": 635347,
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00635300/00635347.jpg",
           "discounts": [
             {
               "id": "40317984",
@@ -1426,7 +1427,6 @@
               "regularPriceText": "Precio Contado: $1079999"
             }
           ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00635300/00635347.jpg",
           "sale_type": [
             "Miembros Comunidad",
             "Todas las Ofertas"
@@ -1434,8 +1434,8 @@
           "product_brand": "TCL",
           "product_is_noa": 1,
           "sku_description": "Aire Acondicionado Split TCL Inverter 3180 Fg 3700 W Frio / Calor Taca-3700fcsd/tpro",
-          "product_main_ean": 7796941324277,
           "sku_display_name": "Aire Acondicionado Split TCL Inverter 3180 Fg 3700 W Frio / Calor Taca-3700fcsd/tpro",
+          "product_main_ean": 7796941324277,
           "product_weighable": 0,
           "store_availability": [
             "056",
@@ -1476,9 +1476,9 @@
           ],
           "product_list_price": 1079999,
           "product_quantity_step": 0,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00635300/00635347.jpg",
-          "product_format_quantity": 0,
           "product_unit_of_measure": "UNI",
+          "product_format_quantity": 0,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00635300/00635347.jpg",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00635300/00635347.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -1491,17 +1491,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00001990",
-              "display_name": "Electro",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
             {
               "group_id": "catv00002000",
               "display_name": "Climatización",
@@ -1556,6 +1545,17 @@
                 {
                   "id": "catv00002000",
                   "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             }
@@ -1949,9 +1949,10 @@
           "product_brand": "RCA",
           "product_is_noa": 1,
           "sku_description": "Aire Acondicionado Split RCA Inverter 2838 Fg 3300 W Frio / Calor Aahp3300inv",
-          "product_main_ean": 7796941231124,
           "sku_display_name": "Aire Acondicionado Split RCA Inverter 2838 Fg 3300 W Frio / Calor Aahp3300inv",
+          "product_main_ean": 7796941231124,
           "product_weighable": 0,
+          "product_list_price": 989999,
           "store_availability": [
             "056",
             "060",
@@ -1989,11 +1990,10 @@
             "238",
             "710"
           ],
-          "product_list_price": 989999,
           "product_quantity_step": 0,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00637500/00637544.jpg",
           "product_format_quantity": 0,
           "product_unit_of_measure": "UNI",
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00637500/00637544.jpg",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00637500/00637544.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -2014,29 +2014,6 @@
                 {
                   "id": "categoria",
                   "display_name": "Categorias"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00002348",
-              "display_name": "Aires Acondicionados Split",
-              "path": "/categoria/catv00001990/catv00002000/catv00004492",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001990",
-                  "display_name": "Electro"
-                },
-                {
-                  "id": "catv00002000",
-                  "display_name": "Climatización"
-                },
-                {
-                  "id": "catv00004492",
-                  "display_name": "Aires Acondicionados"
                 }
               ]
             },
@@ -2071,6 +2048,29 @@
                 {
                   "id": "catv00001990",
                   "display_name": "Electro"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00002348",
+              "display_name": "Aires Acondicionados Split",
+              "path": "/categoria/catv00001990/catv00002000/catv00004492",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
+                },
+                {
+                  "id": "catv00004492",
+                  "display_name": "Aires Acondicionados"
                 }
               ]
             }
@@ -2467,6 +2467,7 @@
           "product_main_ean": 7796962010197,
           "sku_display_name": "Aire Acondicionado Split PHILCO Inverter 4700 Fg 5500 W Frio / Calor Phin55ha2an",
           "product_weighable": 0,
+          "product_list_price": 1319999,
           "store_availability": [
             "056",
             "060",
@@ -2504,11 +2505,10 @@
             "238",
             "710"
           ],
-          "product_list_price": 1319999,
           "product_quantity_step": 0,
+          "product_unit_of_measure": "UNI",
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00634100/00634191.jpg",
           "product_format_quantity": 0,
-          "product_unit_of_measure": "UNI",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00634100/00634191.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -2522,20 +2522,9 @@
           ],
           "groups": [
             {
-              "group_id": "catv00001990",
-              "display_name": "Electro",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00002000",
-              "display_name": "Climatización",
-              "path": "/categoria/catv00001990",
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
               "path_list": [
                 {
                   "id": "categoria",
@@ -2544,6 +2533,10 @@
                 {
                   "id": "catv00001990",
                   "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
                 }
               ]
             },
@@ -2571,9 +2564,9 @@
               ]
             },
             {
-              "group_id": "catv00004492",
-              "display_name": "Aires Acondicionados",
-              "path": "/categoria/catv00001990/catv00002000",
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
               "path_list": [
                 {
                   "id": "categoria",
@@ -2582,10 +2575,17 @@
                 {
                   "id": "catv00001990",
                   "display_name": "Electro"
-                },
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
                 {
-                  "id": "catv00002000",
-                  "display_name": "Climatización"
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             }
@@ -2981,6 +2981,7 @@
           ],
           "sku_id": "sku00534603",
           "sku_plu": 534603,
+          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00534600/00534603.jpg",
           "discounts": [
             {
               "id": "40302311",
@@ -2997,12 +2998,11 @@
             "Miembros Comunidad",
             "Todas las Ofertas"
           ],
-          "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00534600/00534603.jpg",
           "product_brand": "BGH",
           "product_is_noa": 1,
           "sku_description": "Aire Acondicionado Split BGH Inverter 3000 Fg 3550 W Frio / Calor Bsi35wcjw",
-          "product_main_ean": 7796885455693,
           "sku_display_name": "Aire Acondicionado Split BGH Inverter 3000 Fg 3550 W Frio / Calor Bsi35wcjw",
+          "product_main_ean": 7796885455693,
           "product_weighable": 0,
           "store_availability": [
             "056",
@@ -3044,8 +3044,8 @@
           "product_list_price": 1099999,
           "product_quantity_step": 0,
           "product_unit_of_measure": "UNI",
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00534600/00534603.jpg",
           "product_format_quantity": 0,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00534600/00534603.jpg",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00534600/00534603.jpg",
           "product_minimum_quantity": 0,
           "discounts_payment_methods": [
@@ -3074,25 +3074,6 @@
               ]
             },
             {
-              "group_id": "catv00004492",
-              "display_name": "Aires Acondicionados",
-              "path": "/categoria/catv00001990/catv00002000",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001990",
-                  "display_name": "Electro"
-                },
-                {
-                  "id": "catv00002000",
-                  "display_name": "Climatización"
-                }
-              ]
-            },
-            {
               "group_id": "catv00002348",
               "display_name": "Aires Acondicionados Split",
               "path": "/categoria/catv00001990/catv00002000/catv00004492",
@@ -3112,6 +3093,25 @@
                 {
                   "id": "catv00004492",
                   "display_name": "Aires Acondicionados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
                 }
               ]
             },
@@ -3538,8 +3538,8 @@
           "product_brand": "TOP HOUSE",
           "product_is_noa": 1,
           "sku_description": "Aire Acondicionado Split TOP HOUSE 2200 Fg 2600 W Frio / Calor Ths26wcew",
-          "product_main_ean": 7796885016634,
           "sku_display_name": "Aire Acondicionado Split TOP HOUSE 2200 Fg 2600 W Frio / Calor Ths26wcew",
+          "product_main_ean": 7796885016634,
           "product_weighable": 0,
           "product_list_price": 809999,
           "store_availability": [
@@ -3580,8 +3580,8 @@
             "710"
           ],
           "product_quantity_step": 0,
-          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00600800/00600893.jpg",
           "product_format_quantity": 0,
+          "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00600800/00600893.jpg",
           "product_unit_of_measure": "UNI",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00600800/00600893.jpg",
           "product_minimum_quantity": 0,
@@ -3596,13 +3596,21 @@
           ],
           "groups": [
             {
-              "group_id": "catv00001990",
-              "display_name": "Electro",
-              "path": "/categoria",
+              "group_id": "catv00004492",
+              "display_name": "Aires Acondicionados",
+              "path": "/categoria/catv00001990/catv00002000",
               "path_list": [
                 {
                   "id": "categoria",
                   "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                },
+                {
+                  "id": "catv00002000",
+                  "display_name": "Climatización"
                 }
               ]
             },
@@ -3630,21 +3638,13 @@
               ]
             },
             {
-              "group_id": "catv00004492",
-              "display_name": "Aires Acondicionados",
-              "path": "/categoria/catv00001990/catv00002000",
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
               "path_list": [
                 {
                   "id": "categoria",
                   "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001990",
-                  "display_name": "Electro"
-                },
-                {
-                  "id": "catv00002000",
-                  "display_name": "Climatización"
                 }
               ]
             },
@@ -4056,6 +4056,7 @@
           "product_main_ean": 7796962008255,
           "sku_display_name": "Aire Acondicionado Split PHILCO Inverter 3200 Fg 3750 W Frio / Calor Phin37ha2an",
           "product_weighable": 0,
+          "product_list_price": 1199999,
           "store_availability": [
             "056",
             "060",
@@ -4093,7 +4094,6 @@
             "238",
             "710"
           ],
-          "product_list_price": 1199999,
           "product_quantity_step": 0,
           "product_format_quantity": 0,
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00634100/00634190.jpg",
@@ -4110,6 +4110,21 @@
             }
           ],
           "groups": [
+            {
+              "group_id": "catv00002000",
+              "display_name": "Climatización",
+              "path": "/categoria/catv00001990",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                },
+                {
+                  "id": "catv00001990",
+                  "display_name": "Electro"
+                }
+              ]
+            },
             {
               "group_id": "catv00002348",
               "display_name": "Aires Acondicionados Split",
@@ -4134,32 +4149,6 @@
               ]
             },
             {
-              "group_id": "catv00002000",
-              "display_name": "Climatización",
-              "path": "/categoria/catv00001990",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                },
-                {
-                  "id": "catv00001990",
-                  "display_name": "Electro"
-                }
-              ]
-            },
-            {
-              "group_id": "catv00001990",
-              "display_name": "Electro",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
-            {
               "group_id": "catv00004492",
               "display_name": "Aires Acondicionados",
               "path": "/categoria/catv00001990/catv00002000",
@@ -4175,6 +4164,17 @@
                 {
                   "id": "catv00002000",
                   "display_name": "Climatización"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             }
@@ -4610,8 +4610,8 @@
           ],
           "product_list_price": 1999999,
           "product_quantity_step": 0,
-          "product_format_quantity": 0,
           "product_unit_of_measure": "UNI",
+          "product_format_quantity": 0,
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00634100/00634192.jpg",
           "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00634100/00634192.jpg",
           "product_minimum_quantity": 0,
@@ -4625,17 +4625,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00001990",
-              "display_name": "Electro",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
             {
               "group_id": "catv00002348",
               "display_name": "Aires Acondicionados Split",
@@ -4656,6 +4645,17 @@
                 {
                   "id": "catv00004492",
                   "display_name": "Aires Acondicionados"
+                }
+              ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
                 }
               ]
             },
@@ -5085,6 +5085,10 @@
           ],
           "sku_id": "sku00532084",
           "sku_plu": 532084,
+          "sale_type": [
+            "Exclusivas",
+            "Todas las Ofertas"
+          ],
           "discounts": [
             {
               "id": "40311411",
@@ -5097,10 +5101,6 @@
               "regularPriceText": "Precio Regular:"
             }
           ],
-          "sale_type": [
-            "Exclusivas",
-            "Todas las Ofertas"
-          ],
           "image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00532000/00532084.jpg",
           "product_brand": "TOP HOUSE",
           "product_is_noa": 1,
@@ -5108,7 +5108,6 @@
           "sku_display_name": "Aire Acondicionado Split TOP HOUSE 5500 Fg 6500 W Frio / Calor Ths65wccr",
           "product_main_ean": 7796885456133,
           "product_weighable": 0,
-          "product_list_price": 1609999,
           "store_availability": [
             "056",
             "060",
@@ -5146,12 +5145,13 @@
             "238",
             "710"
           ],
+          "product_list_price": 1609999,
           "product_quantity_step": 0,
-          "product_unit_of_measure": "UNI",
           "product_large_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/large/00532000/00532084.jpg",
           "product_format_quantity": 0,
-          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00532000/00532084.jpg",
+          "product_unit_of_measure": "UNI",
           "product_minimum_quantity": 0,
+          "product_medium_image_url": "https://static.cotodigital3.com.ar/sitios/fotos/medium/00532000/00532084.jpg",
           "discounts_payment_methods": [
             {
               "id": "86359681",
@@ -5162,17 +5162,6 @@
             }
           ],
           "groups": [
-            {
-              "group_id": "catv00001990",
-              "display_name": "Electro",
-              "path": "/categoria",
-              "path_list": [
-                {
-                  "id": "categoria",
-                  "display_name": "Categorias"
-                }
-              ]
-            },
             {
               "group_id": "catv00002000",
               "display_name": "Climatización",
@@ -5229,6 +5218,17 @@
                   "display_name": "Climatización"
                 }
               ]
+            },
+            {
+              "group_id": "catv00001990",
+              "display_name": "Electro",
+              "path": "/categoria",
+              "path_list": [
+                {
+                  "id": "categoria",
+                  "display_name": "Categorias"
+                }
+              ]
             }
           ]
         },
@@ -5250,7 +5250,7 @@
     },
     "experiments": []
   },
-  "result_id": "eff34d0c-8248-46fe-8b11-c06253e7a519",
+  "result_id": "7f21492c-0de6-4323-87b2-80a2e8971edd",
   "request": {
     "section": "Products",
     "us": [
@@ -5275,16 +5275,16 @@
       "disable_test_only_global_rules_search": false,
       "disable_test_only_global_rules_browse": false,
       "use_enriched_attributes_as_fuzzy_searchable": false,
+      "recommendations_merge_allowlist_rules": false,
+      "use_ces_blending": false,
       "variation_selection": false,
       "enable_holdout_groups": false,
-      "recommendations_merge_allowlist_rules": false,
-      "use_llm_label_sort": false,
       "refined_tag_rules": true,
-      "use_ces_blending": false,
-      "reranker_transformations_search": false,
-      "reranker_transformations_autocomplete": false,
       "disable_test_only_tag_rules": false,
+      "reranker_transformations_search": false,
       "enable_campaigns_context_selector_expression": true,
+      "use_llm_label_sort": false,
+      "reranker_transformations_autocomplete": false,
       "reranker_transformations_browse": false
     },
     "feature_variants": {
@@ -5300,16 +5300,16 @@
       "disable_test_only_global_rules_search": null,
       "disable_test_only_global_rules_browse": null,
       "use_enriched_attributes_as_fuzzy_searchable": null,
+      "recommendations_merge_allowlist_rules": null,
+      "use_ces_blending": null,
       "variation_selection": null,
       "enable_holdout_groups": null,
-      "recommendations_merge_allowlist_rules": null,
-      "use_llm_label_sort": null,
       "refined_tag_rules": null,
-      "use_ces_blending": null,
-      "reranker_transformations_search": null,
-      "reranker_transformations_autocomplete": null,
       "disable_test_only_tag_rules": null,
+      "reranker_transformations_search": null,
       "enable_campaigns_context_selector_expression": null,
+      "use_llm_label_sort": null,
+      "reranker_transformations_autocomplete": null,
       "reranker_transformations_browse": null
     },
     "pod_id": "dias-magicos-electro"
