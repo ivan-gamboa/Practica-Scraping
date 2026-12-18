@@ -1,4 +1,4 @@
-module.exports = fetchBestSellers;
+module.exports = fetchCoto;
 
 const fs = require('node:fs/promises');
 const path = require('node:path');
@@ -9,7 +9,8 @@ async function saveJson(filePath, data) {
     await fs.writeFile(filePath, content, 'utf8');
 }
 
-async function fetchBestSellers(url) {
+async function fetchCoto(url, seccion) {
+    const name = seccion;
     try {
         const response = await fetch(url, {
             headers: {
@@ -23,8 +24,9 @@ async function fetchBestSellers(url) {
         }
         const data = await response.json();
 
-        // Lo guardo para probar cosas sin llamar a la API 500 veces, aparte dsp puedo verificar los datos q me trae el parser
-        await saveJson(path.join(__dirname, 'data', 'sample-bestsellers.json'), data);
+        // Lo guardo para tener un modelo en donde probar cosas sin llamar a la API 500 veces, 
+        // aparte dsp puedo verificar los datos q me trae el parser
+        await saveJson(path.join(__dirname, '..', 'data', `${name}.json`), data);
 
         return data;
     }
