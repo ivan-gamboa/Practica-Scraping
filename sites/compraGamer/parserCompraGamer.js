@@ -1,6 +1,8 @@
-module.exports = parseCoto;
+module.exports = parseCompraGamer;
 const SUBCATEGORIA_PLACADEVIDEO = new Set([6, 62, 116]);
-function parseCoto(jsonData) {
+
+
+function parseCompraGamer(jsonData) {
     const productosFiltrados = []
 
     for (const producto of jsonData) {
