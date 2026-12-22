@@ -1,35 +1,47 @@
 module.exports = fetchCoto;
 
-const fs = require('node:fs/promises');
-const path = require('node:path');
+const { ProxyAgent, fetch } = require('undici');
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-async function saveJson(filePath, data) {
-    await fs.mkdir(path.dirname(filePath), { recursive: true });
-    const content = JSON.stringify(data, null, 2);
-    await fs.writeFile(filePath, content, 'utf8');
-}
+async function fetchCoto(url, { proxyManager, maxReintentos = 3, timeoutmMs = 5000 } = {}) {
+    let ultimoError;
 
-async function fetchCoto(url, seccion) {
-    try {
-        const response = await fetch(url, {
-            headers: {
-                'Accept': 'application/json',
-                'User-Agent': 'Mozilla/5.0'
+    for (let intento = 1; intento <= maxReintentos; intento++) {
+
+        const proxy = proxyManager.getSiguiente();
+        const agent = proxy ? new ProxyAgent(proxy) : undefined;
+
+        try {
+            const response = await fetch(url, {
+                dispatcher: agent,
+                signal: AbortSignal.timeout(timeoutmMs),
+                headers: {
+                    'Accept': 'application/json',
+                    'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:154.0) Gecko/20100101 Firefox/154.0'
+                }
+            });
+
+            if (response.status === 429 || response.status === 403 || response.status >= 500) {
+                throw new Error(`HTTP ${response.status} (proxy: ${proxy || 'sin proxy'})`)
             }
-        });
 
-        if (!response.ok) {
-            throw new Error(response.status);
+            if (!response.ok) {
+                throw new Error(`Error inesperado: HTTP ${response.status}`);
+            }
+            return await response.json();
         }
-        const data = await response.json();
-
-        // Lo guardo para tener un modelo en donde probar cosas sin llamar a la API 500 veces, 
-        // aparte dsp puedo verificar los datos q me trae el parser
-        await saveJson(path.join(__dirname, '..', 'data', `${seccion}.json`), data);
-
-        return data;
+        catch (error) {
+            ultimoError = error;
+            if (intento < maxReintentos) {
+                await sleep(500 * intento); //sube la espera cuanto mas reintentos haya en el mismo endpoint
+            }
+        }
+        finally {
+            if (agent) {
+                await agent.close().catch(() => { });
+                //cierra el ProxyAgent
+            }
+        }
     }
-    catch (error) {
-        console.error('Fallo en la extraccion: error', error.message);
-    }
+    throw ultimoError;
 }
