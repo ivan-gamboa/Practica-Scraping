@@ -25,8 +25,12 @@ const COMPRAGAMER_ENDPOINTS = [
         url: 'https://static.compragamer.com/productos_caracteristicas'
     }
 ];
+const FULLH4RD_ENDPOINTS = [
+    {
+    }]
 
 module.exports = {
     COTO_ENDPOINTS,
-    COMPRAGAMER_ENDPOINTS
+    COMPRAGAMER_ENDPOINTS,
+    FULLH4RD_ENDPOINTS
 };

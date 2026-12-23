@@ -1,6 +1,6 @@
 module.exports = parseCoto;
 
-async function parseCoto(apiData) {
+function parseCoto(apiData) {
     const resultados = apiData?.response?.results ?? [];
 
     return resultados.map((item) => {

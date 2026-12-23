@@ -1,9 +1,8 @@
-module.exports = parseCompraGamer;
 const SUBCATEGORIA_PLACADEVIDEO = new Set([6, 62, 116]);
 
 
 function parseCompraGamer(jsonData) {
-    const productosFiltrados = []
+    const productosFiltrados = [];
 
     for (const producto of jsonData) {
         if (!producto || typeof producto != 'object') continue;
@@ -25,3 +24,4 @@ function parseCompraGamer(jsonData) {
     }
     return productosFiltrados;
 }
+module.exports = parseCompraGamer;

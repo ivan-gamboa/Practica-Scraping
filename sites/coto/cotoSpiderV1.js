@@ -33,7 +33,13 @@ async function scrapeCoto() {
             const precioOferta = await verify(card.locator('.mini-product-card__price'));
             const ofertaBadge = await verify(card.locator('.mini-product-card__badge--oferta'));
 
-            productos.push({ nombre, id, precioNormal, precioOferta, ofertaBadge });
+            productos.push({
+                nombre,
+                id,
+                precioNormal,
+                precioOferta,
+                ofertaBadge
+            });
         }
 
     }
